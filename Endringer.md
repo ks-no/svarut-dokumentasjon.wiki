@@ -1,3 +1,5 @@
+Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
+
 # Liste over endringer i SvarUt.
 
 * 16.01.2015 
