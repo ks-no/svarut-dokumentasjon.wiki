@@ -3,5 +3,5 @@ Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 # Liste over endringer i SvarUt.
 
 * 16.01.2015 
-  * Innførte sterk kryptering av filene som er lagret på server. Ingen endringer i grensesnitt eller funkasjonalitet.
+  * Innførte sterk kryptering av filene som er lagret på server.
   * Hvis filnavn har mapper, blir forsendelsen avvist (/ eller \ i filnavn)
