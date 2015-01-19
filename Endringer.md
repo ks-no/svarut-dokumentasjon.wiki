@@ -1,0 +1,5 @@
+# Liste over endringer i SvarUt.
+
+* 16.01.2015 
+  * Innførte sterk kryptering av filene som er lagret på server. Ingen endringer i grensesnitt eller funkasjonalitet.
+  * Hvis filnavn har mapper, blir forsendelsen avvist (/ eller \ i filnavn)
