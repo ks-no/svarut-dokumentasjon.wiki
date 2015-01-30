@@ -2,6 +2,9 @@ Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
 
+* 30.01.2015
+  * Innførte validering av forsendelser som blir gjentatt. Hvis **avsender**, **tittel** og **mottaker** er like på 5 forsendelser innenfor 2 døgn blir disse avvist. Det tar 2 døgn etter siste forsøk før vi slipper igjennom den kombinasjonen igjenn.
+  * En tidlig utgave av ForsendelsesServiceV4 er lagt ut for å begynne testing av nivå4 dokument.
 * 16.01.2015 
   * Innførte sterk kryptering av filene som er lagret på server.
   * Originalfiler blir ikke lagret på server hvis det er unødvendig. For å begrense antall filer som må krypteres.
