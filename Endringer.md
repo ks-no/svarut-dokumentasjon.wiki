@@ -2,6 +2,9 @@ Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
 
+* 06.02.2015
+  * Scrollbar på konfigurasjonssiden hvis en har mangen avsendere/organisasjoner.
+  * Økte timeout på søk til 30 sekund.
 * 03.02.2015
   * Lagt til ekstra metadatafelt for avleverende sakssystem på forsendelsesservice versjon 3 og 4
   * HTTP Strict transport security lagt til
