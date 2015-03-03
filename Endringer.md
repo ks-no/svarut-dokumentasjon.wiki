@@ -1,7 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
-
+* 03.03.2015
+  * Endret antall likelydende forsendelser før de blir avvist til 25 fra 5.
 * 06.02.2015
   * Scrollbar på konfigurasjonssiden hvis en har mangen avsendere/organisasjoner.
   * Økte timeout på søk til 30 sekund.
