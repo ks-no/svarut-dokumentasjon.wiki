@@ -1,6 +1,10 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 01.04.2015
+  * Første utkast til integrasjon mot SDP, er klar til produksjonstest fra SvarUt sin side.
+  * Oppgraderte kodeeksempel til v4 av servicen
+  * Generelle ytelse forbedringer, økte ytelsen mot Grafisk Digtal, den var litt treig når det ble sendt 80.000 forsendelser fra Bergen.
 * 03.03.2015
   * Endret antall likelydende forsendelser før de blir avvist til 25 fra 5.
 * 06.02.2015
