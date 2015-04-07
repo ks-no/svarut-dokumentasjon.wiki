@@ -1,6 +1,10 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 07.04.2015
+  * Feilfiks i konfigurasjonsgrensesnitt
+  * Oppdatering av statistikk på forsiden (lest-statistikk skal være oppdatert og mer korrekt)
+  * Endret validering for konteringskoder: det er nå tillatt med punktum (.) og øæå i konteringskoder
 * 01.04.2015
   * Første utkast til integrasjon mot SDP, er klar til produksjonstest fra SvarUt sin side.
   * Oppgraderte kodeeksempel til v4 av servicen
