@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 12.05.2015
+  * Fikset feil dato på printlogger fra Grafisk Digital, 19:00 ble 07:00
 * 07.04.2015
   * Feilfiks i konfigurasjonsgrensesnitt, tilganger til organisasjon fungerte ikke.
   * Oppdatering av statistikk på forsiden (lest-statistikk skal være oppdatert og mer korrekt)
