@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 13.05.2015
+  * Send forsendelse kan no laste opp og ned mottakere i excel format. Det er testet med ca 100.000 mottakere, men fleire skal gå helt fint. 
 * 12.05.2015
   * Fikset feil dato på printlogger fra Grafisk Digital, 19:00 ble 07:00
 * 07.04.2015
