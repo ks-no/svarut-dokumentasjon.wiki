@@ -1,6 +1,10 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 18.05.2015
+  * Fikset excelmal for send forsendelse. Skal no ikke fjerne 0 i starten på fødselsnr.
+  * Default verdier for send forsendelse er tosidig og b-post, som blir billigste alternativ.
+  * Fikset feil ved at konfigurasjon ikke ble lagret før tittel var utfylt i send forsendelse.
 * 13.05.2015
   * Send forsendelse kan no laste opp og ned mottakere i excel format. Det er testet med ca 100.000 mottakere, men fleire skal gå helt fint. 
 * 12.05.2015
