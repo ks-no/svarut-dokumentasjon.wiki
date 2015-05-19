@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 19.05.2015
+  * Fikset hent info for organisasjoner. Sluttet å fungere etter endringene i send forsendelse.
 * 18.05.2015
   * Fikset excelmal for send forsendelse. Skal no ikke fjerne 0 i starten på fødselsnr.
   * Default verdier for send forsendelse er tosidig og b-post, som blir billigste alternativ.
