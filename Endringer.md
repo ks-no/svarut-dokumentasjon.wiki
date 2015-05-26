@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 26.05.2015
+  * Fikset manuell forsendelse til organisasjoner: Organisasjoner ble sendt direkte til print i manuell forsendelse.
 * 19.05.2015
   * Fikset hent info for organisasjoner. Sluttet å fungere etter endringene i send forsendelse.
 * 18.05.2015
