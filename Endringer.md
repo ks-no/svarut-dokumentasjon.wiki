@@ -1,6 +1,10 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 29.05.2015
+  * Fikset avsender advarsler om en har feil på avsender.
+  * Fikset ytelse for SDP, skal nå gå mye raskere å sende til SDP.
+  * Fikset feil ved lagring av print konfigurasjon uten gyldig fakturakonfigurasjon.
 * 26.05.2015
   * Fikset manuell forsendelse til organisasjoner: Organisasjoner ble sendt direkte til print i manuell forsendelse.
 * 19.05.2015
