@@ -4,6 +4,7 @@ Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 * 05.06.2015
   * Fikset feil i mottaker ved opplasting av sertifikat.
   * Fikset nedlasting av nivå4 dokument, hvis du allerede var innlogget med nivå3 i svarut.
+  * Fikset retry hvis oppslag i kontaktregisteret feilet.
 * 29.05.2015
   * Fikset avsender advarsler om en har feil på avsender.
   * Fikset ytelse for SDP, skal nå gå mye raskere å sende til SDP.
