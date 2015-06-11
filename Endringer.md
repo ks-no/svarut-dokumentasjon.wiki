@@ -1,6 +1,9 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 11.06.2015
+  * La til rettighet lese slik at en kan få tilgang til å lese forsendelseloggen.
+  * Fikset feil i giroark generering, kom på feil side ved dobbelsidig print. Print fikk digital ark.
 * 05.06.2015
   * Fikset feil i mottaker ved opplasting av sertifikat.
   * Fikset nedlasting av nivå4 dokument, hvis du allerede var innlogget med nivå3 i svarut.
