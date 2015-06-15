@@ -1,7 +1,7 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
-* 11.06.2015
+* 12.06.2015
   * Fikset problem med gamle avsendere som ikke kunne få fjernet person
 * 11.06.2015
   * La til rettighet lese slik at en kan få tilgang til å lese forsendelseloggen.
