@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 18.06.2015
+  * Fikset orgnr kom ikke med på organisasjons mottakere når de skulle sendes, via svarut websiden med send forsendelse.
 * 17.06.2015
   * Fikset feil hvor personer med lesetilgang ikke fikk opp Forsendelser i menyen. 
 * 12.06.2015
