@@ -3,7 +3,7 @@
 * Forsendelser kan, men må ikke, krypteres før de sendes inn til SvarUt
 * Forsendelsesfiler lagres kryptert på SvarUt sine servere
 * Forsendelsesfiler dekrypteres i det mottaker laster ned filen, med mindre det er e
-* Forsendelser som lastes ned direkte til mottagende (svarinn) dekryptert før de blir importert til sakssystemet, men overføres kryptert.
+* Forsendelser som lastes ned direkte til mottagende (svarinn) dekrypteres før de blir importert til sakssystemet, men overføres kryptert.
 * Forsendelsesfiler som blir lastet ned av mottaker dekrypteres ellers i det de overføres til mottaker. 
 
 ### Forsendelser på nivå 4 ##
