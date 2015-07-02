@@ -1,4 +1,4 @@
-## Generelt om forsendelser ## 
+## Generelt om forsendelser 
 
 * Forsendelser kan, men må ikke, krypteres før de sendes inn til SvarUt
 * Forsendelsesfiler lagres kryptert på SvarUt sine servere
