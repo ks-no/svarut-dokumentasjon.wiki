@@ -1,0 +1,1 @@
+Det er nå mulig å sende sensitive persondata med SvarUt. 
