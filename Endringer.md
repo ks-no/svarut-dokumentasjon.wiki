@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 14.07.2015
+  * Fikset import av xls fil for send forsendelse. Poststed ble land.
 * 02.07.2015
   * Admin kan nå velge mellom å sende forsendelse til Altinn eller SDP
 * 22.06.2015
