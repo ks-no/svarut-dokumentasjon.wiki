@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 24.07.2015
+  * Mulighet til å sende nivå4 forsendelser med send forsendelse.
 * 14.07.2015
   * Fikset import av xls fil for send forsendelse. Poststed ble land.
 * 02.07.2015
