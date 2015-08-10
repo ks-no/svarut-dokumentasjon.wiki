@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 10.08.2015
+  * Tegnsett på melding i e-boks-grensesnitt skal være fikset
 * 29.07.2015
   * Altinn sender nytt varsel etter 24 timer om meldingen ikke er åpnet.
 * 24.07.2015
