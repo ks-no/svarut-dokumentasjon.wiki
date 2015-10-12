@@ -4,7 +4,7 @@ Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 * 12.10.2015
   * Fikset en feil der Send Forsendelse puttet filene i feil rekkefølge. No blir det rekkefølgen som står på siden.
   * Laget mulighet for å hente status på flere forsendelser i et kall.
-  * La til nivå og hvilken postboks i sdp forsendelsen ble sendt til.
+  * La til nivå og hvilken postboks i sdp forsendelsen ble sendt til på rapporter.
   * Fjernet advarsel tekst på SDP. SDP skal no være godt testet i produksjon.
   * Alle forsendelser blir sjekket mot kontaktregisteret, reserverte blir nå sendt direkte til print og ikke til altinn.
 * 10.08.2015
