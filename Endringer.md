@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 21.10.2015
+  * Endret søk etter mottaker, no må hele navnet treffe. søk på "truls normann" treffer på "Ola Truls Normann".
 * 12.10.2015
   * Fikset en feil der Send Forsendelse puttet filene i feil rekkefølge. No blir det rekkefølgen som står på siden.
   * Laget mulighet for å hente status på flere forsendelser i et kall.
