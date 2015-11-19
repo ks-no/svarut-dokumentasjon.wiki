@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 19.11.2015
+  * Registrerer hvem som bruker manuell print.
 * 21.10.2015
   * Viser noark metadata i søkesiden om dette er sendt med forsendelsen.
   * Endret søk etter mottaker, no må hele navnet treffe. søk på "truls normann" treffer på "Ola Truls Normann".
