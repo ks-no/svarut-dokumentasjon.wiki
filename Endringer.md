@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 20.11.2015
+  * Sjekker at bilder i pdfer er lesbare.
 * 19.11.2015
   * Registrerer hvem som bruker manuell print.
 * 21.10.2015
