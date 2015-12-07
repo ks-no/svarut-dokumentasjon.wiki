@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 07.12.2015
+  * Statistikk på framsiden, blir nå oppdatert hver time.
 * 25.11.2015
   * Fikset feil, der framgangsbaren i send forsendelse kunne stoppe.
 * 20.11.2015
