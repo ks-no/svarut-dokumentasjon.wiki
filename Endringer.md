@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 18.12.2015
+  * Fikset feil mot SDP, sdp takler kun 100tegn i tittel, vi kapper tittel hvis den er lenger.
 * 15.12.2015
   * Send til SDP med dokumenter fungerer, det er begrensning på 10 mb og vi sender kun pdf filer. Andre filer godtar ikke sdp, og de avviser filer over 10mb. Det som ikke blir sendt til SDP blir send med link til filen i svarut.
   * 
