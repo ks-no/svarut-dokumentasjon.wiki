@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 01.02.2016
+  * Fikset maler som bruker html i extra_text.
 * 15.01.2016
   * Mulighet til å endre epost, sms og meldinger i altinn og sdp. Hver avsender kan nå skrive den teksten de vil. Det er viktig å teste disse endringene før de taes i bruk i produksjon. Spesielt digipost er veldig restriktive på hva de godtar i dokumentet.
 * 12.01.2016
