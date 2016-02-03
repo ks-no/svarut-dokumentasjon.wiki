@@ -1,0 +1,168 @@
+# Mottaksservice V1
+
+Her beskrives funksjonalitet for Mottaksservice V1\. For å sikre bakoverkompatibilitet for klientene så vil denne versjonen ikke endres.
+
+### Tilgang
+
+Tjenesten bruker HTTP Basic autentication med brukernavn og generert service-passord. Mottakersystem opprettes av KS-SvarUt administrator og service-passordet genereres av person med tilgang via [mottakersystem](https://svarut.ks.no/mottaker/)-siden. Dersom autentiseringen feiler returneres HTTP-status 401 Unauthorized, og ukjent URL gir HTTP-status 404\. Detaljerte feilmeldinger følger også ved feil.
+
+### Tjenester
+
+Forsendelser er tilgjengelig for direkte import til sakssystem i 2 timer. Dersom forsendelsene ikke er lastet ned til sakssystemet innen denne fristen går forsendelsene videre i det normale løpet med varsling i Altinn og til slutt printing.
+
+Tjenestene er tilgjengelige via https://svarut.ks.no/tjenester/svarinn/
+
+#### hentNyeForsendelser (GET)
+
+**https://svarut.ks.no/tjenester/svarinn/mottaker/hentNyeForsendelser**
+
+Henter nye forsendelser for autentisert mottaker (basert på angitt mottaker). En vellykket forespørsel returnerer en liste av forsendelser (JSON). Dersom ingen forsendelser er tilgjengelig sendes en tom liste. Her følger et eksempel på en forsendelse.
+
+<div>
+
+<pre>
+[{
+    "avsender": {
+      "adresselinje1": "Første adresselinje",
+      "adresselinje2": "Andre adresselinje",
+      "adresselinje3": "Tredje adresselinje",
+      "navn": "Tester testmann",
+      "poststed": "Teststad",
+      "postnr": "3333"
+    },
+    "mottaker": {
+      "adresse1": "Første adresselinje",
+      "adresse2": "Andre adresselinje",
+      "adresse3": null,
+      "postnr": "5258",
+      "poststed": "Blomsterdalen",
+      "navn": "Orgnavn",
+      "land": "Norge",
+      "orgnr": "999888777"
+    },
+    "svarSendestil": {
+      "adresse1": "Første adresselinje",
+      "adresse2": "Andre adresselinje",
+      "adresse3": null,
+      "postnr": "5258",
+      "poststed": "Blomsterdalen",
+      "navn": "Orgnavn",
+      "land": "Norge",
+      "orgnr": "999888777", #Eller fnr utfylt
+      "fnr": "22334455566"
+    },
+    "id":"AAAAAAA-AAAA-AAAA-AAAA-AAAAAAAAAAAA",
+    "tittel":"En tittel",
+    "date":1412668736853,
+    "downloadUrl":"https://svarut.ks.no/tjenester/svarinn/forsendelse/AAAAAAA-AAAA-AAAA-AAAA-AAAAAAAAAAAA",
+    "status":"Akseptert",
+    "metadataFraAvleverendeSystem":{
+         "sakssekvensnummer":0,
+         "saksaar":0,
+         "journalaar":0,
+         "journalsekvensnummer":0,
+         "journalpostnummer":0,
+         "journalposttype":"U",
+         "journalstatus":null,
+         "journaldato":null,
+         "dokumentetsDato":null,
+         "tittel":null},
+    "metadataForImport":{
+         "sakssekvensnummer":0,
+         "saksaar":0,
+         "journalaar":0,
+         "journalsekvensnummer":0,
+         "journalpostnummer":0,
+         "journalposttype":null,
+         "journalstatus":"I",
+         "journaldato":null,
+         "dokumentetsDato":"2014-10-21T09:30:13.310+02:00",
+         "tittel":null}
+    },
+    "filmetadata": [
+      {
+        "filnavn": "dokument-d1c6d795.pdf",
+        "mimetype": "application/pdf"
+      }]
+    }]
+            </pre>
+
+Hvis du får en zip fil i downloadUrlen, inneholder filmetadata mimetype på filene inne i zip fila.
+
+</div>
+
+#### hentForsendelsefil (GET)
+
+URL for å hente forsendelser er oppgitt i **downloadUrl**-feltet i JSON-resultatet fra hentNyeForsendelser.
+
+Henter filen for en gitt forsendelse. Kun én fil returneres. Hvis forsendelsen består flere filer er de enten pakket i en samlet PDF eller en .zip fil. Husk at filene kan være store, vi anbefaler å bruke en stream for mottak. MIME-type og filnavn står i headeren. Filen er kryptert med den offentlige nøkkelen til mottakersystemet og må dekrypteres etter nedlasting.
+
+<table class="table table-condensed">
+
+<thead>
+
+<tr>
+
+<th>Felt</th>
+
+<th colspan="2">Beskrivelse</th>
+
+<th>Validering</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td class="bold" rowspan="9">Forsendelsesid</td>
+
+<td colspan="2">Identifikator som unikt identifiserer en forsendelse.</td>
+
+<td>Må være utfylt</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+#### settForsendelseMottatt (POST)
+
+**https://svarut.ks.no/tjenester/svarinn/kvitterMottak/forsendelse/<forsendelseid>**
+
+Etter mottatt forsendelse kvitteres den ut fra importtjenesten. Forsendelsesstatus endres til lest slik at varsel ikke sendes til Altinn. Forsendelsen blir heller ikke sendt til print siden den er mottatt.
+
+<table class="table table-condensed">
+
+<thead>
+
+<tr>
+
+<th>Felt</th>
+
+<th colspan="2">Beskrivelse</th>
+
+<th>Validering</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td class="bold" rowspan="9">Forsendelsesid</td>
+
+<td colspan="2">Identifikator som unikt identifiserer en forsendelse.</td>
+
+<td>Må være utfylt</td>
+
+</tr>
+
+</tbody>
+
+</table>
