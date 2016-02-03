@@ -8,7 +8,7 @@ Kall mot svarut timer ut hvis de tar meir enn 15 minutt. Derfor kan det være lu
 
 |Versjon|Dokumentasjon|WSDL|Status|Endringer|
 |---|---|---|---|---|
-|forsendelseServiceV1|[forsendelseServiceV1](serviceV1.html)|[WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV1?wsdl)|Deprecated|NA|
+|forsendelseServiceV1|[forsendelseServiceV1](../ForsendelseServiceV1)|[WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV1?wsdl)|Deprecated|NA|
 |forsendelseServiceV2|[forsendelseServiceV2](serviceV2.html)|[WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV2?wsdl)|Deprecated|<ul><li>Støtte for mottakeradresse ihht NOARK5 (inkl. Land)</li><li>Ny metode for å hente historikk for en spesifikk forsendelse</li><li>Kun digital levering (dvs. dokumenter som ikke skal til print)</li><li>Støtte for giroark i forsendelse</li><li>Ny metode for å sette status lest fra eksternt system</li></ul>|
 |forsendelseServiceV3|[forsendelseServiceV3](serviceV3.html)|[WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV3?wsdl)|Deprecated|<ul><li>Støtte for lenker i forsendelser</li><li>Støtte for metadata til bruk i automatisk import service</li></ul>|
 |forsendelseServiceV4|[forsendelseServiceV4](serviceV4.html)|[WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV4?wsdl)|Stabil|<ul><li>Støtte for krypterte forsendelser</li><li>Utvidede metadata til bruk i automatisk import service</li><li>Støtte forsendelser som krever nivå4-innlogging</li></ul>|
