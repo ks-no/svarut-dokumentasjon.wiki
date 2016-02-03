@@ -2,7 +2,7 @@
 [Oppsett](Oppsett-og-konfigurasjon)  
 [Integrasjon](Integrasjons-veiledning)  
 [Konfigurasjon](Konfigurasjon-av-SvarUt)  
-Service API  
+[Service API](Integrasjons-veiledning)  
 Kodeeksempler  
 Systemdokumentasjon  
 Mottaksservice  
