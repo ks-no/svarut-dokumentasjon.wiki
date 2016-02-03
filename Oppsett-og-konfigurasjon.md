@@ -8,7 +8,7 @@ SvarUt sørger for at en forsendelse fra sakssystemet kommer frem til adressaten
 
 I forkant av varsling til Altinn kan forsendelser lastes ned og importeres direkte til sakssystemer. Fristen for nedlasting er satt til 2 timer før forsendelsen følger det vanlige forsendelsesløpet i SvarUt. Skissen nedenfor illustrerer hvordan forsendelser behandles.
 
-![](/img/forsendelseStatusOversikt.png)
+![forsendelsestatusoversikt](https://cloud.githubusercontent.com/assets/7090712/12776463/70a64fd2-ca56-11e5-8d31-8696824b8df1.png)
 
 ## Kom igang med SvarUt
 
