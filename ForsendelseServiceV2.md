@@ -2,11 +2,11 @@
 
 Her beskrives funksjonalitet for ForsendelseServiceV2\. For å sikre bakoverkompatibilitet for klientene så vil denne versjonen ikke endres.
 
-### [WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV2?wsdl)
+### [WSDL](https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV2?wsdl)
 
 ### Tilgang
 
-For å benytte Web servicen må en bruke HTTP Basic autentication med brukernavn(avsendernavn) og service-passord. Avsender opprettes av KS-SvarUt administrator/organisasjons administrator og service-passordet genereres av avsender ansvarlig via [konfigurasjon](/konfigurasjon/)-siden.
+For å benytte Web servicen må en bruke HTTP Basic autentication med brukernavn(avsendernavn) og service-passord. Avsender opprettes av KS-SvarUt administrator/organisasjons administrator og service-passordet genereres av avsender ansvarlig via [konfigurasjon](https://svarut.ks.no/konfigurasjon/)-siden.
 
 ### Tjenester
 
