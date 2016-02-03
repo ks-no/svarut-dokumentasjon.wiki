@@ -1,30 +1,69 @@
-# Integrasjons-veiledning
+# Integrasjoner mot SvarUt
 
-Svarut integrasjoner bør gjøre en del tester. Under følger veiledning til hvilke tester som bør gjennomføres før integrasjonen er ferdig - merk at dette ikke er en utfyllende liste, avhengig av hvordan kommunen benytter SvarUt kan ytterligere testing være nødvendig.
+For utsending av forsendelser via KS-SvarUt benyttes en SOAP basert web-service. Denne servicen mottar forsendelsen og relevante metadata, og besørger videre ekspedering via elektroniske meldingstjenester eller vanlig post.
 
-### Konfigurasjon
+For å sikre bakoverkompabilitet versjoneres servicen. Når grensesnittet endres deployes en ny versjon slik at eksisterende klienter selv kan velge når de ønsker å ta i bruk ny versjon. Se tabell under for hvilke versjoner som til enhver tid er støttet. Hver versjon dokumenteres separat. Deprecated bør ikke brukes i nye integrasjoner.
 
-Det første som må gjøres er å konfigurere KS-SvarUt for din kommune. Vi foreslår vi at man benytter "Altinn" som varslingstjeneste og "Manuell Print" som printleverandør i første omgang, senere vil printing med Grafisk Digital som printleverandør være tilgjengelig.
+Kall mot svarut timer ut hvis de tar meir enn 15 minutt. Derfor kan det være lurt å ha timeout på tilkoplingen som er lenger enn dette. Da får avsender ikke timeout uten at den er initiert av SvarUt.
 
-### Testing
+|Versjon|Dokumentasjon|WSDL|Status|Endringer|
+|---|---|---|---|---|
+|forsendelseServiceV1|[forsendelseServiceV1](serviceV1.html)|[WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV1?wsdl)|Deprecated|NA|
+|forsendelseServiceV2|[forsendelseServiceV2](serviceV2.html)|[WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV2?wsdl)|Deprecated|<ul><li>Støtte for mottakeradresse ihht NOARK5 (inkl. Land)</li><li>Ny metode for å hente historikk for en spesifikk forsendelse</li><li>Kun digital levering (dvs. dokumenter som ikke skal til print)</li><li>Støtte for giroark i forsendelse</li><li>Ny metode for å sette status lest fra eksternt system</li></ul>|
+|forsendelseServiceV3|[forsendelseServiceV3](serviceV3.html)|[WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV3?wsdl)|Deprecated|<ul><li>Støtte for lenker i forsendelser</li><li>Støtte for metadata til bruk i automatisk import service</li></ul>|
+|forsendelseServiceV4|[forsendelseServiceV4](serviceV4.html)|[WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV4?wsdl)|Stabil|<ul><li>Støtte for krypterte forsendelser</li><li>Utvidede metadata til bruk i automatisk import service</li><li>Støtte forsendelser som krever nivå4-innlogging</li></ul>|
+|forsendelseServiceV5|[forsendelseServiceV5](serviceV5.html)|[WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV5?wsdl)|Under utvikling</span>|<ul><li>Støtte for å velge om dokumenter skal sendes med til SDP for hver forsendelse.</li><li>Kan fylle ut SvarSendesTil for å gi informasjon om hvem svar på forsendelsen skal sendes til.</li><li>Kan spesifisere om dette er et svar på en tidligere forsendelse.</li></ul>|
 
-#### Forsendelser
+# Nedlasting av forsendelser direkte til sakssystem
 
-Vi har følgende forslag til tester. Under alle testene bør man bekrefte at korrekt informasjon fremkommer i forvaltnings-grensesnittet, spesielt i [forsendelsesoversikten](https://svarut.ks.no/forsendelser/).
+Sakssystemer kan kalle Svarut for å laste ned forsendelser direkte ved å bruke enten en REST-tjeneste eller en SOAP web-service.
 
-*   Benytte funksjonalitet for [manuell forsendelse](https://svarut.ks.no/manuell-innsending/) for å sende en forsendelse til en privat-person ved bruk, for så å bekrefte at denne blir varslet som forventet på Altinn, og at det er mulig å hente ned forsendelsesfilen herfra. Bekreft så at forsendelsen har fått status "lest" i [forsendelsesoversikten](https://svarut.ks.no/forsendelser/).
-*   Utføre samme test som over, men ved bruk av automatisk integrasjon mot KS-SvarUts SOAP-baserte forsendelsesservice, f.eks. via kommunens arkivsystem. Merk at systemet da må konfigureres med generert service-passord
-*   Det bør også gjøres en test der man _ikke_ laster ned forsendelsen innen fristen, for å bekreft at den da blir sendt til printing. Om man har valgt "manuell print" som printleverandør vil dette innebære at forsendelsen skal fremkomme på [oversikt over forsendelser til manuell print](https://svarut.ks.no/manuell-innsending/). Her kan man så markere forsendelsen som printet.
-*   Under oppstart av piloten vil bruk av automatisk print ikke være mulig, men når denne funksjonaliteten kommer på plass bør selvfølgelig også dette alternativet testes. De ulike mulighetene for å spesifisere utskriften (farge/sort-hvitt, ensidig/tosidig) bør forsøkes, og det bør bekreftes at utskriften blir ført på korrekt konteringskode.
+For å sikre bakoverkompabilitet versjoneres servicen. Når grensesnittet endres deployes en ny versjon slik at eksisterende klienter selv kan velge når de ønsker å ta i bruk ny versjon. Se tabell under for hvilke versjoner som til enhver tid er støttet. Hver versjon dokumenteres separat.
 
-#### Avvik
+<table class="table">
 
-Test av avvik kan være vel så viktig som å teste at ting går i henhold til plan. Vi foreslår at man kjører et par tester som resulterer i feilende forsendelser, for å forsikre seg om at kommunens integrasjon håndterer dette på en elegant måte (systemet bør melde at forsendelsen har feilet med en relevant feilmelding). Bekreft også at informative feilmeldinger fremkommer på forsendelsen i [forsendelsesoversikten](https://svarut.ks.no/forsendelser/). Feilscenarioer som bør testes kan være:
+<thead>
 
-*   Sending av svært stort dokument (251 MB+).
-*   Sending av dokument med ugyldig metadata, for eksempel med manglende mottaker
-*   Sending med ugyldig autentisering, for eksempel ved å benytte feil service-passord
+<tr>
 
-### Rapportering av feil
+<th>Versjon</th>
 
-For å sikre effektiv håndtering av feil skal disse rapporteres direkte til [utviklingsteamet](mailto:svarut-utvikling@ks.no?Subject=Feilmelding%20KS-SvarUt). Få med brukernavn og evt. id for forsendelsen i feilmeldingen.
+<th>Dokumentasjon</th>
+
+<th>Status</th>
+
+<th>Endringer</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>Sak-import service V1 REST</td>
+
+<td>[Mottaksservice V1 REST](mottaksservice-REST.html)</td>
+
+<td style="color:#FF0000;">Produksjonstest</td>
+
+<td>NA</td>
+
+</tr>
+
+<tr>
+
+<td>Sak-import service V1 SOAP</td>
+
+<td>[Mottaksservice V1 SOAP](mottaksservice-SOAP.html)</td>
+
+<td style="color:#FF0000;">Produksjonstest</td>
+
+<td>NA</td>
+
+</tr>
+
+</tbody>
+
+</table>
