@@ -20,50 +20,8 @@ Sakssystemer kan kalle Svarut for å laste ned forsendelser direkte ved å bruke
 
 For å sikre bakoverkompabilitet versjoneres servicen. Når grensesnittet endres deployes en ny versjon slik at eksisterende klienter selv kan velge når de ønsker å ta i bruk ny versjon. Se tabell under for hvilke versjoner som til enhver tid er støttet. Hver versjon dokumenteres separat.
 
-<table class="table">
+|Versjon|Dokumentasjon|Status|Endringer|
+|---|---|---|---|
+|Sak-import service V1 REST|[Mottaksservice V1 REST](mottaksservice-REST)|Produksjonstest|NA|
+|Sak-import service V1 SOAP|[Mottaksservice V1 SOAP](mottaksservice-SOAP)|Produksjonstest|NA|
 
-<thead>
-
-<tr>
-
-<th>Versjon</th>
-
-<th>Dokumentasjon</th>
-
-<th>Status</th>
-
-<th>Endringer</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td>Sak-import service V1 REST</td>
-
-<td>[Mottaksservice V1 REST](mottaksservice-REST)</td>
-
-<td style="color:#FF0000;">Produksjonstest</td>
-
-<td>NA</td>
-
-</tr>
-
-<tr>
-
-<td>Sak-import service V1 SOAP</td>
-
-<td>[Mottaksservice V1 SOAP](mottaksservice-SOAP)</td>
-
-<td style="color:#FF0000;">Produksjonstest</td>
-
-<td>NA</td>
-
-</tr>
-
-</tbody>
-
-</table>
