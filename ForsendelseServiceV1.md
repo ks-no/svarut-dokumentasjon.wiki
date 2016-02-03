@@ -2,7 +2,7 @@
 
 Her beskrives funksjonalitet for ForsendelseServiceV1\. For å sikre bakoverkompatibilitet for klientene så vil denne versjonen ikke endres.
 
-### [WSDL](../tjenester/forsendelseservice/ForsendelsesServiceV1?wsdl)
+### [WSDL](https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV1?wsdl)
 
 ### Tilgang
 
