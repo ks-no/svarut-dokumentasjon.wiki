@@ -44,7 +44,7 @@ For å sikre bakoverkompabilitet versjoneres servicen. Når grensesnittet endres
 
 <td>Sak-import service V1 REST</td>
 
-<td>[Mottaksservice V1 REST](mottaksservice-REST.html)</td>
+<td>[Mottaksservice V1 REST](mottaksservice-REST)</td>
 
 <td style="color:#FF0000;">Produksjonstest</td>
 
@@ -56,7 +56,7 @@ For å sikre bakoverkompabilitet versjoneres servicen. Når grensesnittet endres
 
 <td>Sak-import service V1 SOAP</td>
 
-<td>[Mottaksservice V1 SOAP](mottaksservice-SOAP.html)</td>
+<td>[Mottaksservice V1 SOAP](mottaksservice-SOAP)</td>
 
 <td style="color:#FF0000;">Produksjonstest</td>
 
