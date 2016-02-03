@@ -24,9 +24,9 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <th>Felt</th>
 
-<th>Beskrivelse</th>
+<th colspan="2">Beskrivelse</th>
 
-<th colspan="2">Validering</th>
+<th >Validering</th>
 
 </tr>
 
