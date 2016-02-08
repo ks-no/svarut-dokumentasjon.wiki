@@ -6,6 +6,7 @@ Dersom forsendelser skal krypteres, trenger du Unlimited Strength Jurisdiction f
 
 ### Maven dependencies
 
+```html
 <pre class="prettyprint"><dependency>
 	<groupId>org.apache.cxf</groupId>
 	<artifactId>cxf-rt-frontend-jaxws</artifactId>
@@ -32,6 +33,7 @@ Dersom forsendelser skal krypteres, trenger du Unlimited Strength Jurisdiction f
 	<version>1.50</version>
 </dependency>
 	</pre>
+```
 
 ### Maven plugin
 
