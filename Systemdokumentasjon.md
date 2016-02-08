@@ -50,7 +50,7 @@ Web-grensesnitt på svarut.ks.no. Tilbyr følgende funksjonalitet:
 *   Sporing av forsendelser for forvaltning og feilsøking
 *   Manuell innsending av forsendelser
 
-Veiledning til konfigurasjon gjennom denne webappen finnes [her](https://svarut.ks.no/forvaltning/velkommen.html).
+Veiledning til konfigurasjon gjennom denne webappen finnes [her](Oppsett-og-konfigurasjon).
 
 #### Forvaltningsweb for administrator
 
