@@ -1,6 +1,6 @@
 # Kodeeksempel - .NET
 
-Last ned komplett [kodeeksempel](/releases/dot-net-eksempel.zip)
+Last ned komplett [kodeeksempel](../files/121363/dot-net-eksempel.zip)
 
 ### Generelt
 
