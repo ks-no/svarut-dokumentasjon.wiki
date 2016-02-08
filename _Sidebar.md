@@ -8,4 +8,3 @@
 [Kodeeksempel REST (Java)](kodeeksempel-mottaker-rest)
 [Systemdokumentasjon](Systemdokumentasjon)
 [Mottaksservice](Mottaksservice)
-Endringer i SvarUt  
