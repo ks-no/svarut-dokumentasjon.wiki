@@ -8,7 +8,8 @@ KS SvarUt er en applikasjon for ekspedering av forsendelser fra norske kommuner 
 
 ## Komponenter og driftsmiljø
 
-![Komponenter](../img/svarUtKomponenter.png)
+![svarutkomponenter](https://cloud.githubusercontent.com/assets/7090712/12882356/5e0b376c-ce51-11e5-81fb-680247bef0b7.png)
+
 
 KS SvarUt er implementert med javascript og Java, og baserer seg utelukkende på åpne bibiloteker og komponenter. De viktigste er [AngularJS](http://angularjs.org/) og [jQuery](http://jquery.com/) på klientsiden og [Jetty](http://www.eclipse.org/jetty/), [Spring](http://spring.io), [Akka](http://akka.io/) og [MongoDB](http://www.mongodb.org/) på serversiden. Utviklingsmiljø kjøres som VM-bokser av [Vagrant](http://www.vagrantup.com/), og alle miljøer rulles ut og oppgraderes ved bruk av [Puppet](https://puppetlabs.com/).
 
