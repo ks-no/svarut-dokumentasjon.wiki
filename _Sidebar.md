@@ -1,10 +1,12 @@
-[Hjem](/ks-no/svarut-dokumentasjon/wiki)  
+[Hjem](/ks-no/svarut-dokumentasjon/wiki)<hr>
 [Oppsett](Oppsett-og-konfigurasjon)  
 [Integrasjon](Integrasjons-veiledning)  
 [Konfigurasjon](Konfigurasjon-av-SvarUt)  
+<hr>  
 [Service API](Integrasjons-veiledning)  
 [Kodeeksempel (Java)](kodeeksempel-java)  
-[Kodeeksempel (.NET)](kodeeksempel-dot-net)
-[Kodeeksempel REST (Java)](kodeeksempel-mottaker-rest)
-[Systemdokumentasjon](Systemdokumentasjon)
-[Mottaksservice](Mottaksservice)
+[Kodeeksempel (.NET)](kodeeksempel-dot-net)  
+[Kodeeksempel REST (Java)](kodeeksempel-mottaker-rest) 
+<hr>  
+[Systemdokumentasjon](Systemdokumentasjon)  
+[Mottaksservice](Mottaksservice)  
