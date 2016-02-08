@@ -39,7 +39,7 @@ Diagrammet under viser grensesnitt KS SvarUt interagerer med. Til venstre ser vi
 
 #### Forsendelsesservice
 
-SOAP-basert web-service for innsending av forsendelser og sporing av status på disse. WSDL er tilgjengelig [her](https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV1?wsdl) (krever pålogging). Dokumentasjon av dette grensesnittet, og veiledning til hvordan man lager integrasjoner mot dette finner [her](Integrasjons-veiledning) (https://svarut.ks.no/dokumentasjon/teknisk.html). Det er også utarbeidet [eksempel-kode](https://svarut.ks.no/dokumentasjon/kodeeksempel-java.html) som demonstrerer en integrasjon.
+SOAP-basert web-service for innsending av forsendelser og sporing av status på disse. WSDL er tilgjengelig [her](https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV1?wsdl) (krever pålogging). Dokumentasjon av dette grensesnittet, og veiledning til hvordan man lager integrasjoner mot dette finner [her](Integrasjons-veiledning). Det er også utarbeidet [eksempel-kode](kodeeksempel-java) som demonstrerer en integrasjon.
 
 #### Forvaltningsweb for brukere
 
