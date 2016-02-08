@@ -54,4 +54,4 @@ Siste steg er å kvittere ut forsendelsen. Oppgi forsendelsesid til importtjenes
 
 ## Forsendelsesflyt i SvarUt
 
-![](/img/forsendelseStatusOversikt.png)
+![forsendelsestatusoversikt](https://cloud.githubusercontent.com/assets/7090712/12776463/70a64fd2-ca56-11e5-8d31-8696824b8df1.png)
