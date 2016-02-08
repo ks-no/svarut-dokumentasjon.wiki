@@ -33,7 +33,7 @@ Kravene til filarkivet er lave for CPU / minne, men høye for lagringsplass, sid
 
 Diagrammet under viser grensesnitt KS SvarUt interagerer med. Til venstre ser vi grensesnittene som eksponeres til brukere, innbyggere og administrator, til høyre grensesnitt applikasjonen selv benytter.
 
-![Integrasjoner](../img/svarUtIntegrasjoner.png)
+![svarutintegrasjoner](https://cloud.githubusercontent.com/assets/7090712/12882407/a0981f28-ce51-11e5-87f0-b390681645da.png)
 
 ### Grensesnitt eksponert av KS SvarUt
 
