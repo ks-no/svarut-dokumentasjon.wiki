@@ -7,7 +7,7 @@ Dersom forsendelser skal krypteres, trenger du Unlimited Strength Jurisdiction f
 ### Maven dependencies
 
 ```html
-<pre class="prettyprint"><dependency>
+<dependency>
 	<groupId>org.apache.cxf</groupId>
 	<artifactId>cxf-rt-frontend-jaxws</artifactId>
 	<version>${cxf.version}</version>
@@ -32,12 +32,12 @@ Dersom forsendelser skal krypteres, trenger du Unlimited Strength Jurisdiction f
 	<artifactId>bcprov-jdk15on</artifactId>
 	<version>1.50</version>
 </dependency>
-	</pre>
 ```
 
 ### Maven plugin
 
-<pre class="prettyprint"><build>
+```html
+<build>
 	<plugins>
 		<plugin>
 			<groupId>org.apache.cxf</groupId>
@@ -73,11 +73,12 @@ Dersom forsendelser skal krypteres, trenger du Unlimited Strength Jurisdiction f
 		</plugin>
 	</plugins>
 </build>
-	</pre>
+```
 
 ### Kall av tjenesten
 
-<pre class="prettyprint">public class ForsendelseService {
+```html
+public class ForsendelseService {
 
 	private final static String USERNAME = "brukernavn";
 	private final static String PASSORD = "passord";
@@ -112,11 +113,13 @@ Dersom forsendelser skal krypteres, trenger du Unlimited Strength Jurisdiction f
 		props.put(PROPERTY_MTOM, Boolean.TRUE);
 		return props;
 	}
-}</string,></string,object></string,></string,></string,object></pre>
+}
+```
 
 ### Eksempel
 
-<pre class="prettyprint">    public void sendEksempelUkryptertForsendelseV4() {
+```html
+public void sendEksempelUkryptertForsendelseV4() {
         ForsendelsesServiceV4 service = ForsendelseService.create();
         Forsendelse forsendelse = ForsendelseBuilder.createUkryptert();
 
@@ -231,4 +234,4 @@ public class ForsendelseBuilder {
 	}
 
 }
-	</pre>
+```
