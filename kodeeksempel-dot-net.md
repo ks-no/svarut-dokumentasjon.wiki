@@ -6,7 +6,7 @@ Last ned komplett [kodeeksempel](/releases/dot-net-eksempel.zip)
 
 *   Bruk WCF til import av WSDL
 *   Sett authenticationScheme til Basic i config: <httpsTransport ... authenticationScheme="Basic" ... />
-*   Bytt ut textMessageEncoding i config med mtomMessageEncoding: <mtomMessageEncoding maxReadPoolSize="211" maxWritePoolSize="2132" messageVersion="Soap12" writeEncoding="utf-8"/>
+*   Bytt ut textMessageEncoding i config med mtomMessageEncoding: ```html<mtomMessageEncoding maxReadPoolSize="211" maxWritePoolSize="2132" messageVersion="Soap12" writeEncoding="utf-8"/>```
 
 ### Konfigurasjon (app.config)
 
