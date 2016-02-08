@@ -1,6 +1,6 @@
 # Kodeeksempel - Mottakersystem REST service
 
-Last ned komplett [kodeeksempel](/filer/kodeeksempel-mottaker-rest.zip)
+Last ned komplett [kodeeksempel](../files/121367/kodeeksempel-mottaker-rest.zip)
 
 ### Maven dependencies
 
