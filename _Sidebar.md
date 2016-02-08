@@ -3,9 +3,9 @@
 [Integrasjon](Integrasjons-veiledning)  
 [Konfigurasjon](Konfigurasjon-av-SvarUt)  
 [Service API](Integrasjons-veiledning)  
-[Kodeeksempel (Java)] (kodeeksempel-java)  
-[Kodeeksempel (.NET)] (kodeeksempel-dot-net)
-[Kodeeksempel REST (Java)] (kodeeksempel-mottaker-rest)
-Systemdokumentasjon  
-Mottaksservice  
+[Kodeeksempel (Java)](kodeeksempel-java)  
+[Kodeeksempel (.NET)](kodeeksempel-dot-net)
+[Kodeeksempel REST (Java)](kodeeksempel-mottaker-rest)
+[Systemdokumentasjon](Systemdokumentasjon)
+[Mottaksservice](Mottaksservice)
 Endringer i SvarUt  
