@@ -5,7 +5,7 @@
 [Service API](Integrasjons-veiledning)  
 [Kodeeksempel (Java)] (kodeeksempel-java)  
 [Kodeeksempel (.NET)] (kodeeksempel-dot-net)
-[Kodeeksempel mottaker REST Service (Java)] (kodeeksempel-mottaker-rest)
+[Kodeeksempel REST Service (Java)] (kodeeksempel-mottaker-rest)
 Systemdokumentasjon  
 Mottaksservice  
 Endringer i SvarUt  
