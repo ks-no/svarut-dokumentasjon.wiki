@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 08.02.2016
+  * Ny epost mal for varslinger fra altinn.
 * 01.02.2016
   * Fikset maler som bruker html i extra_text.
 * 15.01.2016
