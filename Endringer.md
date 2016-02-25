@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 25.02.2016
+  * Fikset feil ved send forsendelse hvor noen fikk opp feilmelding om at pdfene overskred 250mb uten at de gjorde det.
 * 08.02.2016
   * Ny epost mal for varslinger fra altinn.
 * 01.02.2016
