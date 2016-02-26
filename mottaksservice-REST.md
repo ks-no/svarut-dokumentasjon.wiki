@@ -52,9 +52,11 @@ Henter nye forsendelser for autentisert mottaker (basert på angitt mottaker). E
       "fnr": "22334455566"
     },
     "id":"AAAAAAA-AAAA-AAAA-AAAA-AAAAAAAAAAAA",
+    "svarPaForsendelse": "BBBBBB-BBBB-CCCC-BBBB-BBBBBBBBBB",
     "tittel":"En tittel",
     "date":1412668736853,
     "downloadUrl":"https://svarut.ks.no/tjenester/svarinn/forsendelse/AAAAAAA-AAAA-AAAA-AAAA-AAAAAAAAAAAA",
+    "niva": "3",
     "status":"Akseptert",
     "metadataFraAvleverendeSystem":{
          "sakssekvensnummer":0,
