@@ -9,4 +9,5 @@
 [Kodeeksempel REST (Java)](kodeeksempel-mottaker-rest) 
 <hr>  
 [Systemdokumentasjon](Systemdokumentasjon)  
+[Sikkerhet](Sikkerhet)
 [Mottaksservice](Mottaksservice)  
