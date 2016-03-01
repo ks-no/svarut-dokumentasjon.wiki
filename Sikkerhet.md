@@ -1,0 +1,1 @@
+Følgende skisse viser 
