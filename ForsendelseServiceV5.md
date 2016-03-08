@@ -498,6 +498,10 @@ Henter status for en forsendelse. En forsendelse kan ha en av tilstandene beskre
 
 <dd>Meldingen er validert og forsendelsesfil dannet.</dd>
 
+<dt>Klar for mottak</dt>
+
+<dd>Venter på at forsendelse skal bli lastet ned av mottaker.</dd>
+
 <dt>Varslet</dt>
 
 <dd>Et varsel om forsendelsen er sendt til varslingstjenesten.</dd>
