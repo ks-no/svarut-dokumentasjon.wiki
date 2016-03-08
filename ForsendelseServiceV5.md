@@ -132,10 +132,14 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 <td class="bold">DokumentType</td>
 
 <td colspan="2">Fritekst felt for å kunne identifisere dokument type. Dette feltet blir ikke brukt til noe i dag, men vil bli søkbart og tilgengelig i SvarInn.
-* M083 dokumenttype 
-* Beskrivelse:        Navn på type dokument
-* Arkivenhet:        dokumentbeskrivelse
-* Betingelser:        Ingen obligatoriske typer.  Aktuelle verdier kan f.eks. være: "Brev", "Rundskriv", "Faktura", "Ordrebekreftelser" (eksempler fra N5 metadatakatalog).</td>
+<ul>
+<li> M083 dokumenttype </li>
+<li> Beskrivelse:        Navn på type dokument</li>
+<li> Arkivenhet:        dokumentbeskrivelse</li>
+<li> Betingelser:        Ingen obligatoriske typer.  Aktuelle verdier kan f.eks. være: "Brev", "Rundskriv", "Faktura", "Ordrebekreftelser" (eksempler fra N5 metadatakatalog).</li>
+</ul>
+
+</td>
 
 </tr>
 
