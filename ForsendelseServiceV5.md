@@ -127,6 +127,17 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 <td colspan="2">Identifikator som identifiserer systemet som gjør web-service kallet, vil blant annet kunne benyttes for statistikk og feilsøking. Bruk følgende for sak/arkivsystemene: Ephorte, ESA, 360 og Websak. For andre fagsystemer avtales dette med KS KommIT på [svarut@ks.no](mailto:svarut@ks.no). Obligatorisk felt.</td>
 
 </tr>
+<tr>
+
+<td class="bold">DokumentType</td>
+
+<td colspan="2">Fritekst felt for å kunne identifisere dokument type. Dette feltet blir ikke brukt til noe i dag, men vil bli søkbart og tilgengelig i SvarInn.
+* M083 dokumenttype 
+* Beskrivelse:        Navn på type dokument
+* Arkivenhet:        dokumentbeskrivelse
+* Betingelser:        Ingen obligatoriske typer.  Aktuelle verdier kan f.eks. være: "Brev", "Rundskriv", "Faktura", "Ordrebekreftelser" (eksempler fra N5 metadatakatalog).</td>
+
+</tr>
 
 <tr>
 
