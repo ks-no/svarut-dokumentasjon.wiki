@@ -145,6 +145,16 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
+<td class="bold">eksternref</td>
+
+<td colspan="2">Ekstern id for forsendelsen, ingen sjekk på innhold i SvarUt. Det vil komme mulighet for å hente ut forsendelser i søk og via api på eksternref.
+</td>
+
+</tr>
+
+
+<tr>
+
 <td class="bold">Tittel</td>
 
 <td colspan="2">Tittel på forsendelsen. Tittel blir vist i tittelfeltet på melding til Altinn, og i listen over innkommende meldinger.</td>
