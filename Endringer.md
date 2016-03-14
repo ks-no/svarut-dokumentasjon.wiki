@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 14.03.2016
+  * Endret antall timer vi venter på at forsendelse skal bli lest i altinn fra 48 timer til 40.
 * 25.02.2016
   * Fikset feil ved send forsendelse hvor noen fikk opp feilmelding om at pdfene overskred 250mb uten at de gjorde det.
 * 08.02.2016
