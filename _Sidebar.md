@@ -1,4 +1,7 @@
-[Hjem](/ks-no/svarut-dokumentasjon/wiki)<hr>
+[Hjem](/ks-no/svarut-dokumentasjon/wiki)
+
+[Endringer i SvarUt](Endringer)  
+<hr>
 [Oppsett](Oppsett-og-konfigurasjon)  
 [Integrasjon](Integrasjons-veiledning)  
 [Konfigurasjon](Konfigurasjon-av-SvarUt)  
