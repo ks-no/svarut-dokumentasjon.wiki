@@ -1,6 +1,9 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 16.03.2016
+  * svarSendesTil brukes nå som avsender på postlagt brev også. Gjelder v5.
+  * Bedre feilmeldinger på v5 servicen.
 * 14.03.2016
   * Endret antall timer vi venter på at forsendelse skal bli lest i altinn fra 48 timer til 40.
   * Alle som har tilgang til forsendelser i svarut kan nå sette disse til Manuelt handtert. Dette betyr at SvarUt slutter å sende forsendelsene videre. De er fortsatt tilgjengelig.
