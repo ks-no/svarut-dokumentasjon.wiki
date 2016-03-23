@@ -2,6 +2,7 @@ Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
 * 22.03.2016
+  * Fiks for lesefrist, etter endring til 40 timer tok den ikke høgde for arbeidsdager, no er det 40 timer på dager som er arbeidsdag.
   * Ikke levert status for kunDigitale forsendelser hvor link til nedlasting ikke har vert mulig å levere.
 * 16.03.2016
   * svarSendesTil brukes nå som avsender på postlagt brev også. Gjelder v5.
