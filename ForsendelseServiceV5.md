@@ -82,7 +82,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <td>Postnummer</td>
 
-<td>Må være utfylt</td>
+<td>Må være utfylt, 4 tall for norske adresser</td>
 
 </tr>
 
