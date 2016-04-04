@@ -8,7 +8,7 @@
 <hr>  
 [Service API](Integrasjons-veiledning)  
 [Kodeeksempel (Java)](kodeeksempel-java)  
-[Kodeeksempel (.NET)](kodeeksempel-dot-net)  
+[Kodeeksempel (.NET)](https://github.com/ks-no/svarut-dot-net-eksempel)  
 [Kodeeksempel REST (Java)](kodeeksempel-mottaker-rest) 
 <hr>  
 [Systemdokumentasjon](Systemdokumentasjon)  
