@@ -7,7 +7,7 @@
 [Konfigurasjon](Konfigurasjon-av-SvarUt)  
 <hr>  
 [Service API](Integrasjons-veiledning)  
-[Kodeeksempel (Java)](kodeeksempel-java)  
+[Kodeeksempel (Java)](https://github.com/ks-no/svarut-java-eksempel)  
 [Kodeeksempel (.NET)](https://github.com/ks-no/svarut-dot-net-eksempel)  
 [Kodeeksempel REST (Java)](kodeeksempel-mottaker-rest) 
 <hr>  
