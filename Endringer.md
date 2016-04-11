@@ -1,6 +1,9 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 11.04.2016
+  * Sender varslinger med original filer for nedlasting, en link per fil og mulighet for å laste ned alle i zip fil.
+  * SDP med sendMedDokumenter skrudd på, vil nå sende alle filene med, første fil som hoveddokument og resten som vedlegg.
 * 22.03.2016
   * Fiks for lesefrist, etter endring til 40 timer tok den ikke høgde for arbeidsdager, no er det 40 timer på dager som er arbeidsdag.
   * Ikke levert status for kunDigitale forsendelser hvor link til nedlasting ikke har vert mulig å levere.
