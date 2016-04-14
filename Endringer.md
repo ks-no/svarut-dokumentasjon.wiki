@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 14.04.2016
+  * Forsendelser med en side blir alltid simplex print, uansett hva avsender sender. 
 * 11.04.2016
   * Sender varslinger med original filer for nedlasting, en link per fil og mulighet for å laste ned alle i zip fil.
   * SDP med sendMedDokumenter skrudd på, vil nå sende alle filene med, første fil som hoveddokument og resten som vedlegg.
