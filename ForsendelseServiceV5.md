@@ -129,7 +129,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 </tr>
 <tr>
 
-<td class="bold">DokumentType</td>
+<td class="bold">DokumentType - denne blir fjernet - kommer i versjon 6</td>
 
 <td colspan="2">Fritekst felt for å kunne identifisere dokument type. Dette feltet blir ikke brukt til noe i dag, men vil bli søkbart og tilgengelig i SvarInn.
 <ul>
