@@ -23,5 +23,5 @@ For å sikre bakoverkompabilitet versjoneres servicen. Når grensesnittet endres
 |Dokumentasjon|Status|Endringer|
 |---|---|---|---|
 |[MottaksService V1 REST](mottaksservice-REST)|Produksjonstest|NA|
-|[MottaksService V1 SOAP](mottaksservice-SOAP)|Produksjonstest|NA|
+|[MottaksService V1 SOAP](mottaksservice-SOAP)|Utgår, ingen har tatt denne i bruk, så denne blir ikke vedlikeholdt|NA|
 
