@@ -54,7 +54,7 @@ Henter nye forsendelser for autentisert mottaker (basert på angitt mottaker). E
     "id":"AAAAAAA-AAAA-AAAA-AAAA-AAAAAAAAAAAA",
     "svarPaForsendelse": "BBBBBB-BBBB-CCCC-BBBB-BBBBBBBBBB",
     "eksternRef": "en ref fra avsender",
-    "dokumentType": "dokumentType sett av avsender",
+    "forsendelseType": "forsendelseType sett av avsender(heter dokumentType i v5 av servicen)",
     "tittel":"En tittel",
     "date":1412668736853,
     "downloadUrl":"https://svarut.ks.no/tjenester/svarinn/forsendelse/AAAAAAA-AAAA-AAAA-AAAA-AAAAAAAAAAAA",
