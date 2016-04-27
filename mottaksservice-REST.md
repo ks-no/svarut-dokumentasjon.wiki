@@ -81,7 +81,7 @@ Henter nye forsendelser for autentisert mottaker (basert på angitt mottaker). E
          "journalstatus":"I",
          "journaldato":null,
          "dokumentetsDato":"2014-10-21T09:30:13.310+02:00",
-         "tittel":null}
+         "tittel":null
     },
     "filmetadata": [
       {
