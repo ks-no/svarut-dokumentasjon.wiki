@@ -227,7 +227,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <td class="bold">Mimetype</td>
 
-<td>Mimetype på være application/pdf hvis den skal til print. Kun digital levering er valgt kan vi ta imot annet.</td>
+<td>Mimetype må være application/pdf hvis den skal til print. Dersom "Kun digital" levering er valgt kan vi ta imot annet.</td>
 
 <td>Kun application/pdf hvis den skal til print</td>
 
