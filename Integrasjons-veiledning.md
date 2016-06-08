@@ -13,7 +13,7 @@ Kall mot svarut timer ut hvis de tar meir enn 15 minutt. Derfor kan det være lu
 |[forsendelseServiceV3](ForsendelseServiceV3)|[WSDL](https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV3?wsdl)|Deprecated|<ul><li>Støtte for lenker i forsendelser</li><li>Støtte for metadata til bruk i automatisk import service</li></ul>|
 |[forsendelseServiceV4](ForsendelseServiceV4)|[WSDL](https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV4?wsdl)|Deprecated|<ul><li>Støtte for krypterte forsendelser</li><li>Utvidede metadata til bruk i automatisk import service</li><li>Støtte forsendelser som krever nivå4-innlogging</li></ul>|
 |[forsendelseServiceV5](ForsendelseServiceV5)|[WSDL](https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV5?wsdl)|Stabil|<ul><li>Kan fylle ut SvarSendesTil for å gi informasjon om hvem svar på forsendelsen skal sendes til, dette blir brukt som avsender adresse på postlagt brev også.</li><li>Kan spesifisere om dette er et svar på en tidligere forsendelse.</li><li>Lagt til dokumentType for å si hvilken type forsendelse dette er(blir renamet til forsendelseType i v6)</li><li>Eksternref en id som kan brukes til å finne forsendelser</li></ul>|
-|[forsendelseServiceV6](ForsendelseServiceV5)|[WSDL](https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV6?wsdl)|Under utvikling||
+|[forsendelseServiceV6](ForsendelseServiceV5)|[WSDL](https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV6?wsdl)|Under utvikling|<ul><li>Kan legge med svar på forsendelse link, slik at mottaker kan svare på forsendelsen.</li></ul>|
 
 # Nedlasting av forsendelser direkte til sakssystem
 

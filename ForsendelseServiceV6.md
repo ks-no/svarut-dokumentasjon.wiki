@@ -209,6 +209,14 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
+<td class="bold">svarPaForsendelseLink</td>
+
+<td colspan="2">Mottaker kan svare på forsendelse. Orgnr i svar sendes til må matche et orgnr i edialog mottakere.</td>
+
+</tr>
+
+<tr>
+
 <td class="bold" rowspan="5">Liste med pdf filer</td>
 
 <td colspan="2">Rekkefølgen er rekkefølgen de kommer i brevet. Total filstørrelse inntil 250MB er støttet.</td>
