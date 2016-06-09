@@ -1,6 +1,9 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 09.06.2016
+  * Søk etter forsendelser for SvarInn lagt ut.
+  * Edialog er klar for test.
 * 14.04.2016
   * Forsendelser med en side blir alltid simplex print, uansett hva avsender sender. 
 * 11.04.2016
