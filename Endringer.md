@@ -1,6 +1,8 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 20.06.2016
+  * Endret max størrelse til 350mb for filer til print, og ubegrenset for kundDigitalForsendelse filer.
 * 09.06.2016
   * Søk etter forsendelser for SvarInn lagt ut.
   * Edialog er klar for test.
