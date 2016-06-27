@@ -279,7 +279,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <td class="bold">Url tekst</td>
 
-<td>Mimetype på være application/pdf. Kun det som blir støttet nå.</td>
+<td></td>
 
 <td>Må være utfylt</td>
 
