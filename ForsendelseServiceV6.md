@@ -1,4 +1,4 @@
-# ForsendelseServiceV5
+# ForsendelseServiceV6
 
 Her beskrives funksjonalitet for ForsendelseServiceV6
 
