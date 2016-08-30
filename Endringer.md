@@ -1,7 +1,10 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
-* 27.06.2015
+* 30.08.2016
+  * Mulighet for å legge på orgnr på avsender som brukes som returadresse. Mottakere som svarer digitalt vil svare til dette orgnret.
+  * Fletteforsendelse i send forsendelse. Mulighet for å laste opp ei fil for hver mottaker. F.eks ved utsending av faktura.
+* 27.06.2016
   * Kan sende svar på forsendelse url med forsendelser fra send forsendelse
 * 20.06.2016
   * Endret max størrelse til 350mb for filer til print, og ubegrenset for kundDigitalForsendelse filer.
