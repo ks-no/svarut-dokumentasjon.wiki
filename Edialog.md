@@ -7,7 +7,7 @@ Her kan en velge mottaker blandt alle som er registrert i SvarUt.
 
 For å aktivere eDialog må en bruke SvarInn(Mottakerservice). Da vil brevene som er sendt fra edialog automatisk komme inn i saksystemet.
 
-Det er mulig å lenke til edialog hvor en låser en mottaker, da er urlen https://svarut.ks.no/edialog/mottaker/<orgnr>. Bruk orgnr du har registrert i SvarUt Edialog konfigurasjonen.
+Det er mulig å lenke til edialog hvor en låser en mottaker, da er urlen https://svarut.ks.no/edialog/mottaker/\<orgnr\>. Bruk orgnr du har registrert i SvarUt Edialog konfigurasjonen.
 
 Hvis en benytter v6 av forsendelseservicen i SvarUt kan en sende med en lenke til edialog for å besvare forsendelsen. Denne linken vil da ha utfylt avsender, mottaker og tittel.
 
