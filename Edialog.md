@@ -1,6 +1,6 @@
 # Edialog
 
-Sikker innsending av brev via SvarUt til mottakersystem i SvarUt. 
+Sikker innsending av brev via SvarUt til mottakersystem i SvarUt. For å starte å bruke Edialog må du benytte svarinn. Edialog kan aktiveres i konfigurasjonen for en avsender i svarut. Alle brev som blir send til edialog mottakeren du konfigurerer vil bruke denne avsender for eventuelle kostnader tilknyttet forsendelsen.
 
 Edialog er tilgjengelig på https://svarut.ks.no/edialog/
 Her kan en velge mottaker blandt alle som er registrert i SvarUt.
