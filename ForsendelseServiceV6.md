@@ -690,3 +690,39 @@ Setter status for en forsendelse til lest basert på forsendelsesId. Benyttes fo
 </tbody>
 
 </table>
+
+#### retrieveForsendelseIdByEksternRef
+
+Henter liste med forsendelseider som har denne eksternRef. Forsendelsene må være sendt av avsender som er innlogget.
+
+<table class="table table-condensed">
+
+<thead>
+
+<tr>
+
+<th>Felt</th>
+
+<th colspan="2">Beskrivelse</th>
+
+<th>Validering</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td class="bold">EksternRef</td>
+
+<td colspan="2">EksternRef, id som identifiserer forsendelsen hos avsender.</td>
+
+<td>Må være utfylt</td>
+
+</tr>
+
+</tbody>
+
+</table>
