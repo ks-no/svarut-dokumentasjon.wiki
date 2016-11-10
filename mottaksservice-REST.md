@@ -239,7 +239,6 @@ Hvis mottak av forsendelse feilet, kan dette meldes tilbake til SvarUt. Dette vi
 <td>Må være utfylt</td>
 </tr>
 <tr>
-<td> ds</td>
 <td class="bold" rowspan="9">Forsendelsesid</td>
 <td colspan="2">Identifikator som unikt identifiserer en forsendelse.</td>
 </tr>
