@@ -234,10 +234,11 @@ Hvis mottak av forsendelse feilet, kan dette meldes tilbake til SvarUt. Dette vi
 <tbody>
 
 <tr>
-  <td>Forsendelsesid</td>
-  <td>Identifikator som unikt identifiserer en forsendelse.</td>
+  <td class="bold" rowspan="9">Forsendelsesid</td>
+  <td colspan="2">Identifikator som unikt identifiserer en forsendelse.</td>
   <td>Må være utfylt</td>
 </tr>
+
 
 </tbody>
 
