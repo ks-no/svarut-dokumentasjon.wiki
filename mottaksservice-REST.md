@@ -238,8 +238,9 @@ Hvis mottak av forsendelse feilet, kan dette meldes tilbake til SvarUt. Dette vi
   <td colspan="2">Identifikator som unikt identifiserer en forsendelse.</td>
   <td>Må være utfylt</td>
 </tr>
-  <td class="bold">Permanaent</td>
-  <td colspan="2">Identifikator som unikt identifiserer en forsendelse.</td>
+  <td class="bold">Feilmelding</td>
+  <td colspan="2">Kan være permanent eller middlertidig. 
+Hvis feilen er ikke mulig å fikse kan den markeres som permanent. Feilen som er markert permanent blir sent via annen kanal.Hvis forsendelsen er kun Digital og markert som permanentfeil vil den velge annen kanal og ikke blir varslet hvis forsendelsen ikke blir hentet.</td>
   <td>Må være utfylt</td>
 </tbody>
 
