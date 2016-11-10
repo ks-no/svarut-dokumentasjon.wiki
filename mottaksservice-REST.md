@@ -232,17 +232,16 @@ Hvis mottak av forsendelse feilet, kan dette meldes tilbake til SvarUt. Dette vi
 </thead>
 
 <tbody>
-
 <tr>
-
 <td class="bold" rowspan="9">Forsendelsesid</td>
-
 <td colspan="2">Identifikator som unikt identifiserer en forsendelse.</td>
-
 <td>Må være utfylt</td>
-
 </tr>
-
+<tr>
+<td class="bold" rowspan="9">Forsendelsesid</td>
+<td colspan="2">Identifikator som unikt identifiserer en forsendelse.</td>
+<td>Må være utfylt</td>
+</tr>
 
 </tbody>
 
