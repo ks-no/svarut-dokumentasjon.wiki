@@ -246,7 +246,7 @@ Hvis mottak av forsendelse feilet, kan dette meldes tilbake til SvarUt. Dette vi
 <tr>
   <td class="bold">permanent</td>
   <td colspan="2">Kan være permanent eller middlertidig. 
-Hvis feilen er ikke mulig å fikse kan den markeres som permanent. Feilen som er markert permanent blir sent via annen kanal.Hvis forsendelsen er kun Digital og markert som permanentfeil vil den velge annen kanal og ikke blir varslet hvis forsendelsen ikke blir hentet. Normal varsel mail for ikke hentede forsendelser via SvarInn blir ikke sendt.</td>
+Hvis feilen er ikke mulig å fikse kan den markeres som permanent. Feilen som er markert permanent blir sent via annen kanal.Hvis forsendelsen er kun Digital og markert som permanentfeil vil den velge annen kanal og ikke blir varslet hvis forsendelsen ikke blir hentet. Normal varselmail for ikke hentede forsendelser via SvarInn blir ikke sendt.</td>
   <td>Må være utfylt</td>
 </tr>
 </tbody>
