@@ -238,8 +238,9 @@ Hvis mottak av forsendelse feilet, kan dette meldes tilbake til SvarUt. Dette vi
   <td colspan="2">Identifikator som unikt identifiserer en forsendelse.</td>
   <td>Må være utfylt</td>
 </tr>
-
-
+  <td class="bold" rowspan="9">Permanaent</td>
+  <td colspan="1">Identifikator som unikt identifiserer en forsendelse.</td>
+  <td>Må være utfylt</td>
 </tbody>
 
 </table>
