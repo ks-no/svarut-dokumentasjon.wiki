@@ -240,6 +240,7 @@ Hvis mottak av forsendelse feilet, kan dette meldes tilbake til SvarUt. Dette vi
 </tr>
 <tr>
 <td class="bold" rowspan="9">Forsendelsesid</td>
+<td class="bold" rowspan="9">Forsendelsesid</td>
 <td>dsdsd</td>
 <td>Identifikator som unikt identifiserer en forsendelse.</td>
 </tr>
