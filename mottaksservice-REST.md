@@ -242,6 +242,15 @@ Hvis mottak av forsendelse feilet, kan dette meldes tilbake til SvarUt. Dette vi
 <td>Må være utfylt</td>
 
 </tr>
+<tr>
+
+<td class="bold" rowspan="9">Permanent</td>
+
+<td colspan="2">Feilen må være permanent eller middlertidig. Hvis feilen er permanennt blir forsendelesen sendt via annen kanal. Hvis forsendelsen er digitalt må den hentes via annen kanal.</td>
+
+<td>Permanent</td>
+
+</tr>
 
 </tbody>
 
