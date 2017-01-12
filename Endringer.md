@@ -1,6 +1,31 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 11.01.2017
+  * Fix for adresse henting i manuell forsendelse som kunne feil
+  * Mulighet for å ha flere varslings eposter i Mottakersystem
+  * Fiks for fakturafil til SDP, ble originalfil ikke den med grågiro.
+* 19.12.2016
+  * Fikset feil mimetype for excel fil i opplasting av mottakerliste
+  * fikset postnr som mangler i excel fil
+  * fikset orgnr som har mellomrom i excel fil
+* 05.12.2016
+  * Fjernet andrevarsel etter 24 timer i altinn. Dette resulterte ikke i flere leste forsendelser
+* 11.11.2016
+  * Kan legge til flere orgnr i samme operasjon i mottakersystem
+* 21.10.2016
+  * starter svarinn varsel mailer
+* 20.10.2016
+  * Noarkmetadata i excel/csv exporten under forsendelser
+* 12.10.2016
+  * fix import at mottakere i manuellforsendelse hvor postnr hadde leading zeros i excel fila.
+* 15.09.2016
+  * Mulighet for å hente status på eksternRef i forsendelse service
+  * Kunne markere svarinn forsendelse mottat i forsendelser søket i SvarUt
+  * Kutter sms tekst til SDP hvis den oversskred grensen på 160 tegn
+  * Endret from adresse i altinn varser til noreply@altinn.no
+* 13.09.2016
+  * Fikset zip fil opplasting manuell forsendelse
 * 30.08.2016
   * Mulighet for å legge på orgnr på avsender som brukes som returadresse. Mottakere som svarer digitalt vil svare til dette orgnret.
   * Fletteforsendelse i send forsendelse. Mulighet for å laste opp ei fil for hver mottaker. F.eks ved utsending av faktura.
