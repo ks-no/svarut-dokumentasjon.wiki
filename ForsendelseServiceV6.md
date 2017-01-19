@@ -16,7 +16,7 @@ Forsendelsesservicet tilbyr følgende funksjonalitet:
 
 Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende metadata inkluderes:
 
-<table class="table table-condensed">
+<table>
 
 <thead>
 
@@ -36,7 +36,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold" rowspan="10">Mottaker</td>
+<td rowspan="10">Mottaker</td>
 
 <td colspan="2">PrivatPerson eller Organisasjon, full adresse må være utfylt, for sending til Altinn må orgnr/fødselsnr være utfylt. Støtte for utenlandske adresser.</td>
 
@@ -44,7 +44,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Navn</td>
+<td>Navn</td>
 
 <td>Navn på mottaker.</td>
 
@@ -54,7 +54,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Adresse1</td>
+<td>Adresse1</td>
 
 <td>Adresselinje1</td>
 
@@ -62,7 +62,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Adresse2</td>
+<td>Adresse2</td>
 
 <td>Adresselinje2</td>
 
@@ -70,7 +70,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Adresse3</td>
+<td>Adresse3</td>
 
 <td>Adresselinje3</td>
 
@@ -78,7 +78,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Postnr</td>
+<td>Postnr</td>
 
 <td>Postnummer</td>
 
@@ -88,7 +88,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Poststed</td>
+<td>Poststed</td>
 
 <td>Poststed</td>
 
@@ -98,7 +98,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Land</td>
+<td>Land</td>
 
 <td>Land</td>
 
@@ -106,7 +106,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Fødselsnr</td>
+<td>Fødselsnr</td>
 
 <td>Hvis Privat, må være utfylt for å kunne levere til altinn.</td>
 
@@ -114,7 +114,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Orgnr</td>
+<td>Orgnr</td>
 
 <td>Hvis organisasjon, må være utfylt for å kunne levere til altinn.</td>
 
@@ -122,14 +122,14 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Avgivende system</td>
+<td>Avgivende system</td>
 
 <td colspan="2">Identifikator som identifiserer systemet som gjør web-service kallet, vil blant annet kunne benyttes for statistikk og feilsøking. Bruk følgende for sak/arkivsystemene: Doculive, Ephorte, ESA, 360 og Websak. For andre fagsystemer avtales dette med KS KommIT på [svarut@ks.no](mailto:svarut@ks.no). Obligatorisk felt.</td>
 
 </tr>
 <tr>
 
-<td class="bold">ForsendelseType - heter dokumentType i versjon 5</td>
+<td>ForsendelseType - heter dokumentType i versjon 5</td>
 
 <td colspan="2">Fritekst felt for å kunne identifisere forsendelse type. Dette feltet blir ikke brukt til noe i dag, men vil bli søkbart og tilgengelig i SvarInn.
 
@@ -139,7 +139,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">eksternref</td>
+<td>eksternref</td>
 
 <td colspan="2">Ekstern id for forsendelsen, ingen sjekk på innhold i SvarUt. Det vil komme mulighet for å hente ut forsendelser i søk og via api på eksternref.
 </td>
@@ -149,7 +149,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Tittel</td>
+<td>Tittel</td>
 
 <td colspan="2">Tittel på forsendelsen. Tittel blir vist i tittelfeltet på melding til Altinn, og i listen over innkommende meldinger.</td>
 
@@ -159,7 +159,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Konteringskode</td>
+<td>Konteringskode</td>
 
 <td colspan="2">Kode som beskriver faktureringskonto for forsendelsen. Kan benyttes for å gruppere meldingsstatistikk gjennom forvaltningsløsningen, og sendes videre til print-leverandør.</td>
 
@@ -169,7 +169,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Printkonfigurasjon</td>
+<td>Printkonfigurasjon</td>
 
 <td colspan="2">Konfigurasjon for hvordan dokumentet skal printes, dobbeltsidig, fargeprint, A-Post, B-Post</td>
 
@@ -177,7 +177,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">KunDigitalLevering</td>
+<td>KunDigitalLevering</td>
 
 <td colspan="2">Vi leverer kun digitalt, ingen print og postlegging. Hvis dokumentet ikke kan leveres digital blir det ikke levert. Hvis KunDigitalLevering er valgt må fødselsnr eller orgnr være utfylt.</td>
 
@@ -185,7 +185,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">kryptert</td>
+<td>kryptert</td>
 
 <td colspan="2">Settes til true dersom fil(ene) som sendes er kryptert. Dersom kryptering ikke er brukt må denne være satt til false. Se kodeeksempler for eksempel på kryptering. Det må være kryptert med CMS med svarut sin publickey. [Den offentlige nøkkelen](/forsendelse/publickey/hent)</td>
 
@@ -193,7 +193,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">krevNiva4Innlogging</td>
+<td>krevNiva4Innlogging</td>
 
 <td colspan="2">Forsendelsen krever nivå 4-innlogging for å kunne lastes ned. Disse forsendelsene må være kryptert.</td>
 
@@ -201,7 +201,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">svarPaForsendelse</td>
+<td>svarPaForsendelse</td>
 
 <td colspan="2">Forsendelseid til forsendelse dette er et svar på.</td>
 
@@ -209,7 +209,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">svarPaForsendelseLink</td>
+<td>svarPaForsendelseLink</td>
 
 <td colspan="2">Mottaker kan svare på forsendelse. Orgnr i svar sendes til må matche et orgnr i edialog mottakere.</td>
 
@@ -217,7 +217,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold" rowspan="5">Liste med filer</td>
+<td rowspan="5">Liste med filer</td>
 
 <td colspan="2">Rekkefølgen er rekkefølgen de kommer i brevet. Total filstørrelse inntil 350MB er støttet når det skal printes. Ellers er det ikke begrensning.</td>
 
@@ -225,7 +225,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Filnavn</td>
+<td>Filnavn</td>
 
 <td>Filnavn er for intern bruk, må være unikt i en forsendelse.</td>
 
@@ -233,7 +233,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Mimetype</td>
+<td>Mimetype</td>
 
 <td>Mimetype på være application/pdf hvis den skal til print. Kun digital levering er valgt kan vi ta imot annet.</td>
 
@@ -243,7 +243,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Data</td>
+<td>Data</td>
 
 <td>Fildata</td>
 
@@ -251,7 +251,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">GiroarkSider</td>
+<td>GiroarkSider</td>
 
 <td>Liste med sidetall som skal printes på gult giroark. Digital versjon vil få grått giroark. Første side er 1.</td>
 
@@ -259,7 +259,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold" rowspan="4">Liste med Lenker</td>
+<td rowspan="4">Liste med Lenker</td>
 
 <td colspan="2">Rekkefølgen er samme som de vil komme i brevet. Kan være tom.</td>
 
@@ -267,7 +267,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Url lenke</td>
+<td>Url lenke</td>
 
 <td>Selve lenken til dokument/nettside</td>
 
@@ -277,7 +277,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Url tekst</td>
+<td>Url tekst</td>
 
 <td></td>
 
@@ -287,7 +287,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Ledetekst</td>
+<td>Ledetekst</td>
 
 <td>Teksten som kommer før lenken i brevet</td>
 
@@ -295,7 +295,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold" rowspan="13">Metadata fra avleverende system</td>
+<td rowspan="13">Metadata fra avleverende system</td>
 
 <td colspan="2">Noark5 metadata fra avleverende system, foreløbig oversikt</td>
 
@@ -303,73 +303,73 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Saksekvensnummer</td>
+<td>Saksekvensnummer</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Saksaar</td>
+<td>Saksaar</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Journalaar</td>
+<td>Journalaar</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Journalseksvensnummer</td>
+<td>Journalseksvensnummer</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Journalpostnummer</td>
+<td>Journalpostnummer</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Journalposttype</td>
+<td>Journalposttype</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Journalstatus</td>
+<td>Journalstatus</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Journaldato</td>
+<td>Journaldato</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">DokumentetsDato</td>
+<td>DokumentetsDato</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Tittel</td>
+<td>Tittel</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Saksbehandler</td>
+<td>Saksbehandler</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">EkstraMetadata</td>
+<td>EkstraMetadata</td>
 
 <td>Liste med key,value for forskjellige behov. Keys må være unique.</td>
 
@@ -377,7 +377,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold" rowspan="6">Metadata i mottakende system</td>
+<td rowspan="6">Metadata i mottakende system</td>
 
 <td colspan="2">Noark5 metadata som stemmer med mottakende system. Kan brukes til å legge dokumentet på rett sak. Samme som over.</td>
 
@@ -385,43 +385,43 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Saksekvensnummer</td>
+<td>Saksekvensnummer</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Saksaar</td>
+<td>Saksaar</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Journalposttype</td>
+<td>Journalposttype</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Journalstatus</td>
+<td>Journalstatus</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">DokumentetsDato</td>
+<td>DokumentetsDato</td>
 
 </tr>
 
 <tr>
 
-<td class="bold">Tittel</td>
+<td>Tittel</td>
 
 </tr>
 
 <tr>
 
-<td class="bold" rowspan="10">SvarSendesTil</td>
+<td rowspan="10">SvarSendesTil</td>
 
 <td colspan="2">PrivatPerson eller Organisasjon, full adresse må være utfylt. Dette er mottaker som en skal sende til om en vil svare på forsendelsen. Valgfritt å fylle ut. Dette blir brukt som avsender adresse i digital kommunikasjon og på print i posten. Vil overstyre avsender adresse i konfigurasjonen.</td>
 
@@ -429,7 +429,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Navn</td>
+<td>Navn</td>
 
 <td>Navn på mottaker.</td>
 
@@ -439,7 +439,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Adresse1</td>
+<td>Adresse1</td>
 
 <td>Adresselinje1</td>
 
@@ -447,7 +447,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Adresse2</td>
+<td>Adresse2</td>
 
 <td>Adresselinje2</td>
 
@@ -455,7 +455,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Adresse3</td>
+<td>Adresse3</td>
 
 <td>Adresselinje3</td>
 
@@ -463,7 +463,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Postnr</td>
+<td>Postnr</td>
 
 <td>Postnummer</td>
 
@@ -473,7 +473,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Poststed</td>
+<td>Poststed</td>
 
 <td>Poststed</td>
 
@@ -483,7 +483,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Land</td>
+<td>Land</td>
 
 <td>Land</td>
 
@@ -491,7 +491,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Fødselsnr</td>
+<td>Fødselsnr</td>
 
 <td>Må være utfylt om en skal svare til privatperson.</td>
 
@@ -499,7 +499,7 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold">Orgnr</td>
+<td>Orgnr</td>
 
 <td>Må være utfylt om en skal svare til en organisasjon.</td>
 
