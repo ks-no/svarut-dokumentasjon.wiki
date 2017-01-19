@@ -11,7 +11,6 @@
 [Kodeeksempel (.NET)](https://github.com/ks-no/svarut-dot-net-eksempel)  
 [Kodeeksempel REST (Java)](kodeeksempel-mottaker-rest) 
 <hr>  
-[Systemdokumentasjon](Systemdokumentasjon)  
 [Sikkerhet](Sikkerhet)  
 [Mottaksservice](Mottaksservice)  
 [Edialog](Edialog)
