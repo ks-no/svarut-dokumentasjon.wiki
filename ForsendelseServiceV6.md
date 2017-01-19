@@ -217,9 +217,9 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 <tr>
 
-<td class="bold" rowspan="5">Liste med pdf filer</td>
+<td class="bold" rowspan="5">Liste med filer</td>
 
-<td colspan="2">Rekkefølgen er rekkefølgen de kommer i brevet. Total filstørrelse inntil 250MB er støttet.</td>
+<td colspan="2">Rekkefølgen er rekkefølgen de kommer i brevet. Total filstørrelse inntil 350MB er støttet når det skal printes. Ellers er det ikke begrensning.</td>
 
 </tr>
 
