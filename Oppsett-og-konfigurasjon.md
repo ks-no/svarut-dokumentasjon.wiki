@@ -4,11 +4,7 @@ Kort introduksjon til SvarUt og hvilke steg som må gjennomføres før SvarUt ka
 
 ## Hvordan håndterer SvarUt forsendelser?
 
-SvarUt sørger for at en forsendelse fra sakssystemet kommer frem til adressaten. En forsendelse kan bestå av én eller flere filer og kan sendes til innbyggere eller organisasjoner. Dersom fødselsnummer eller organisasjonsnummer oppgis vil mottakeren varsles gjennom Altinn og få mulighet til å laste ned forsendelsen digitalt. Dersom lesefristen er utløpt eller det ikke er mulig å levere forsendelsen digitalt vil forsendelsen sendes til en printleverandør.
-
-I forkant av varsling til Altinn kan forsendelser lastes ned og importeres direkte til sakssystemer. Fristen for nedlasting er satt til 2 timer før forsendelsen følger det vanlige forsendelsesløpet i SvarUt. Skissen nedenfor illustrerer hvordan forsendelser behandles.
-
-![forsendelsestatusoversikt](https://cloud.githubusercontent.com/assets/7090712/12776463/70a64fd2-ca56-11e5-8d31-8696824b8df1.png)
+SvarUt sørger for at en forsendelse fra sakssystemet kommer frem til adressaten. En forsendelse kan bestå av én eller flere filer og kan sendes til innbyggere eller organisasjoner. Dersom fødselsnummer eller organisasjonsnummer oppgis vil mottakeren motta forsendelsen gjennom en digital kanal. Dersom levering digitalt ikke er mulig vil forsendelsen sendes til en printleverandør.
 
 ## Kom igang med SvarUt
 
