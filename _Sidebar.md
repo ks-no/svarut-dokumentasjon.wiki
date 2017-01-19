@@ -3,7 +3,6 @@
 [Endringer i SvarUt](Endringer)  
 <hr>
 [Oppsett](Oppsett-og-konfigurasjon)  
-[Integrasjon](Integrasjons-veiledning)  
 [Konfigurasjon](Konfigurasjon-av-SvarUt)  
 <hr>  
 [Service API](Integrasjons-veiledning)  
