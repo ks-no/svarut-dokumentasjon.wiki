@@ -171,44 +171,6 @@ Etter mottatt forsendelse kvitteres den ut fra importtjenesten. Forsendelsesstat
 
 </table>
 
-#### hentForsendelsefil (GET)
-
-URL for å hente forsendelser er oppgitt i **downloadUrl**-feltet i JSON-resultatet fra hentNyeForsendelser.
-
-Henter filen for en gitt forsendelse. Kun én fil returneres. Hvis forsendelsen består flere filer er de enten pakket i en samlet PDF eller en .zip fil. Husk at filene kan være store, vi anbefaler å bruke en stream for mottak. MIME-type og filnavn står i headeren. Filen er kryptert med den offentlige nøkkelen til mottakersystemet og må dekrypteres etter nedlasting.
-
-<table class="table table-condensed">
-
-<thead>
-
-<tr>
-
-<th>Felt</th>
-
-<th colspan="2">Beskrivelse</th>
-
-<th>Validering</th>
-
-</tr>
-
-</thead>
-
-<tbody>
-
-<tr>
-
-<td class="bold" rowspan="9">Forsendelsesid</td>
-
-<td colspan="2">Identifikator som unikt identifiserer en forsendelse.</td>
-
-<td>Må være utfylt</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
 #### settForsendelseMottakFeilet (POST)
 
 **https://svarut.ks.no/tjenester/svarinn/mottakFeilet/forsendelse/{forsendelseid}**
