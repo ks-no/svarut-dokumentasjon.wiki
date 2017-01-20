@@ -1,16 +1,23 @@
 # ForsendelseServiceV6
 
-Her beskrives funksjonalitet for ForsendelseServiceV6
-
-### [WSDL](https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV6?wsdl)
-
 ### Tilgang
 
-For å benytte webservicen må en bruke HTTP Basic autentication med brukernavn(avsendernavn) og service-passord. Avsender opprettes av KS-SvarUt administrator/organisasjons administrator og service-passordet genereres av avsender ansvarlig via [konfigurasjon](https://svarut.ks.no/konfigurasjon/)-siden.
+For å benytte web-tjenesten må en bruke HTTP Basic autentication med brukernavn(avsendernavn) og service-passord. Avsender opprettes av KS-SvarUt administrator/organisasjons administrator. Service-passordet genereres av avsender-ansvarlig via [konfigurasjon](https://svarut.ks.no/konfigurasjon/)-siden.
 
 ### Tjenester
 
 Forsendelsesservicet tilbyr følgende funksjonalitet:
+
+| Operasjon                          | Inndata      | Utdata               | Kort beskrivelse |
+| ---------------------------------- | ------------ | -------------------- | ---------------- |
+| sendForsendelse                    | Forsendelse | forsendelsesid| Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt.|
+| retrieveForsendelseStatus          | forsendelsesid | ForsendelseStatus | Henter status for en forsendelse.
+| retrieveForsendelseStatuser        | List\<forsendelsesid\> | List\<StatusResult\> | Henter status for flere forsendelseer. Returnerer liste med status, når status oppstod og forsendelseid.
+| retrieveForsendelseHistorikk       | forsendelsesid | ForsendelseHistorikk | Henter historikk for en forsendelse, tilsvarer ekspederingsloggen i forsendelsesoversikten.
+| retrieveForsendelseIdByEksternRef  | eksternref | List\<forsendelsesid\> | Henter liste med forsendelseider som har denne eksternRef.
+| setForsendelseLestAvEksterntSystem | forsendelsesid,<br/> lestAvFodselsnummer,<br/> navnPaEksterntSystem, <br />datoLest | (Ingen retur) | Benyttes for å sette status til lest når dokumentet har blitt lest utenfor vårt system.
+
+Definisjonsfil (WSDL) for tjenesten finnes her https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV6?wsdl
 
 #### sendForsendelse
 
