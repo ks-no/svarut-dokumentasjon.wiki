@@ -20,8 +20,11 @@ Forsendelsesservicet tilbyr følgende funksjonalitet:
 Definisjonsfil (WSDL) for tjenesten finnes her https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV6?wsdl
 
 #### sendForsendelse
+SendForsendelse for ekspedering i SvarUt. Hvis du får 200 ok er forsendelsen er mottat og akseptert av SvarUt. Dette betyr at vi da vil garantere levering til mottaker (kunDigital har ikke garantert levering). Hvis det skulle oppstå problemer vil avsender bli kontaktet. Dette betyr at jobben til avleverende system nå er ferdig.
 
-Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende metadata inkluderes:
+Feilmeldinger på tjeneste skal kunne presenteres for bruker. Det kan komme tekniske feilmeldinger, men da er disse greit å vise hvis de skal kontakte SvarUt for hjelp.
+
+Følgende metadata inkluderes:
 
 <table>
 
@@ -518,7 +521,9 @@ Hovedtjeneste som sender inn forsendelse til ekspedering av KS-SvarUt. Følgende
 
 #### retrieveForsendelseStatus
 
-Henter status for en forsendelse. En forsendelse kan ha en av tilstandene beskrevet under:
+Henter status for en forsendelse. Denne bør bruker når det er behov for å vise status. Tenkt brukt f.eks om saksbehandler lurer på hva som er status på forsendelsen. Status kan endre seg på kort varsel, vi anbefaler derfor å ikke mellomlagre disse verdiene i eget system, men heller hente de når de skal vises.
+
+En forsendelse kan ha en av tilstandene beskrevet under:
 
 ##### Tilstander (normalløp):
 
@@ -582,7 +587,8 @@ Henter status for en forsendelse. En forsendelse kan ha en av tilstandene beskre
 
 #### retrieveForsendelseStatuser
 
-Henter status for flere forsendelseer. Returnerer liste med status, når status oppstod og forsendelseid.
+Henter status for flere forsendelseer. Samme som retrieveForsendelseStatus bare for flere forsendelser i samme kall.
+Returnerer liste med status, når status oppstod og forsendelseid.
 
 <dl class="dl-horizontal">
 
@@ -602,7 +608,7 @@ Henter status for flere forsendelseer. Returnerer liste med status, når status 
 
 #### retrieveForsendelseHistorikk
 
-Henter historikk for en forsendelse. Returnerer en liste med beskrivelse av hva som har skjedd og når det inntraff. Listen tilsvarer ekspederingsloggen i forsendelsesoversikten.
+Henter historikk for en forsendelse. Returnerer en liste med beskrivelse av hva som har skjedd og når det inntraff. Listen tilsvarer ekspederingsloggen i forsendelsesoversikten. Tenkt brukt hvis saksbehandler eller kundestøtte trenger å vite detaljene ved en forsendelse.
 
 <table class="table table-condensed">
 
