@@ -139,7 +139,7 @@ Følgende metadata inkluderes:
 </tr>
 <tr>
 
-<td>ForsendelseType - heter dokumentType i versjon 5</td>
+<td>dokumentType - blir endret til forsendelseType i nyere versjoner</td>
 
 <td colspan="2">Fritekst felt for å kunne identifisere forsendelse type. Dette feltet blir ikke brukt til noe i dag, men vil bli søkbart og tilgengelig i SvarInn.
 
