@@ -2,14 +2,17 @@
 
 [Endringer i SvarUt](Endringer)  
 <hr>
+
 [Oppsett](Oppsett-og-konfigurasjon)  
 [Konfigurasjon](Konfigurasjon-av-SvarUt)  
-<hr>  
+<hr>
+
 [Service API](Integrasjons-veiledning)  
 [Kodeeksempel (Java)](https://github.com/ks-no/svarut-java-eksempel)  
 [Kodeeksempel (.NET)](https://github.com/ks-no/svarut-dot-net-eksempel)  
 [Kodeeksempel REST (Java)](kodeeksempel-mottaker-rest) 
-<hr>  
+<hr>
+
 [Sikkerhet](Sikkerhet)  
 [Mottaksservice](Mottaksservice)  
 [Edialog](Edialog)
