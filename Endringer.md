@@ -1,6 +1,51 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 02.05.2017
+  * Fix for sms rapport excel/csv dump, viser mer enn 20 linjer.
+  * Fix for sms søk viser flere treff
+  * Fix tlfliste excel dump, status ble feil ved to feiltyper.
+* 27.04.2017
+  * Edialog åpnet for flere formater, skal nå støtte alle arkiv formater.
+* 21.04.2017
+  * Excel opplasting på send forsendelse er begrenset til 5mb og import får kun kjøre i 1 min.
+* 20.04.2017
+  * Edialog framside har mistet postnr og poststed, fikset.
+  * Fikset manuell print varsel mail, deaktiverte avsendere fix.
+  * Fix for send forsendelse hvor filsjekk ikke ble korrekt alltid. Fikk avsendere uten fil, sjølv om fil var lastet opp.
+* 06.04.2017
+  * Fikset slik at deaktiverte avsendere ikke lager manuellprint varsel mail.
+  * Fjernet krav om postnr på utenlandsadresse.
+* 31.03.2017
+  * Sjekker orgnr mot difi ved aktivering av SDP. Avsenderid blir ikke sjekket, det er fortsatt mulig å legge inn ugyldig avsenderid som ikke er mottat fra difi.
+  * Legge til flere orgnr på mottakersystem fikset. 
+* 28.03.2017
+  * Viser når tlf og epost er sist oppdatert i KRR register oppslag.
+* 20.03.2017
+  * Fix zip opplasting i send forsendelse. Siden zip ikke har encoding på filnavn i standarden. Handteringen er bedre nå slik at flere encodinger blir korrekt.
+* 16.03.2017
+  * Endret print pdf, skal nå ha med seg layers i print.
+* 06.03.2017
+  * Laget varselmail for manuellprint, blir nå varslet om det er eldre enn 7 dager siden printet sist.
+* 03.03.2017
+  * La til mulighet for å søke på tlfnr i sms rapport.
+  * La til sjekk for duplikate tlfnr i sms utsending, får ikke sende før duplikater er fjernet.
+* 28.02.2017
+  * Fix småfeil funnet i sms
+  * Leste forsendelser forsvinner nå fra manuellprint når de blir lest etter at forsendelsen er klar for print.
+  * Fikset feil i statestikk framside noen statuser ble ikke vist.
+* 15.02.2017
+  * Print kostnad forsvann fra excel/csv export etter nye loggfiler fra grafisk digtial, lagt inn igjen.
+* 14.02.2017
+  * Fjerner fnr fra edialog framside pdf
+  * Åpner sms utsending i produksjon
+  * Krever fakturakonfigurasjon utfylt når altinn blir valgt som kanal
+* 31.01.2017
+  * Fikset feil i send forsendelse hvor returadresse ble feil.
+* 24.01.2017
+  * Fikset feil hvor framsidetekst ble lagret som adresselinje 2 i konfigurasjonen
+* 19.01.2017
+  * Ny log melding fra grafisk digital, får nå tidspunkt for postlegging
 * 11.01.2017
   * Fix for adresse henting i manuell forsendelse som kunne feil
   * Mulighet for å ha flere varslings eposter i Mottakersystem
