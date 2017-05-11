@@ -13,14 +13,14 @@ Følgende nye felter må også fylles ut:
 * Markere ett dokument som inngår i signeringsoppdraget
 
 ## Sekvensdiagrammer
-### Mellom fagsystem, Svarut og innbygger
+### Fra fagsystem via Svarut til innbygger
 ![alternative text](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/ks-no/svarut-dokumentasjon/master/signering/puml/fagsystem.puml?2)
 
 Innføringen av signeringsoppdrag gir ingen endringer i oppførsel utover validering. Varslig vil gå ut til Altinn eller SDP dersom innbygger ikke har reservert seg. Dersom innbygger ikke har åpnet Altinn innen lesefristen vil brev gå ut i posten.
 
 Innbygger kan signere elektronisk frem til gyldigheten på signeringsoppdraget utløper, selv om brevet er sendt i posten.
   
-### Mellom innbygger, Svarut og fagsystem
+### Fra innbygger via Digipost og Svarut til fagsystem
 ![alternative text](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/ks-no/svarut-dokumentasjon/master/signering/puml/innbygger.puml?2)
 
 Innbygger logger på Altinn/SDP og trykker på signeringslenken som er oppgitt i meldingen. Dette er en lenke til Svarut. Svarut vil validere og sjekke at det er et gyldig signeringsoppdrag. 
