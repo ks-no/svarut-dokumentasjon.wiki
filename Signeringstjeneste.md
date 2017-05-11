@@ -2,15 +2,15 @@
 Avtale om bruk av signeringstjenesten må gjøres med Difi og forutsetter at dere allerede har avtale om SDP. Når avtalene er inngått må dere aktivere tjenesten inne på [konfigurasjon](https://svarut.ks.no/konfigurasjon/#/) under SDP-fanen.
 
 ## API
-Bruker operasjonen sendForsendelse i tjenesten [ForsendelseServiceV7](https://github.com/ks-no/svarut-dokumentasjon/wiki/ForsendelseServiceV7)
+Bruker operasjonen _**sendForsendelse**_ i tjenesten [ForsendelseServiceV7](https://github.com/ks-no/svarut-dokumentasjon/wiki/ForsendelseServiceV7)
 
 Følgende eksisterende felter må fylles ut:
-* /sendForsendelse/forsendelse/svarSendesTil[@Type=organisasjon]/orgnr - Organisasjonsnummer til enhenten som skal ha det signerte dokumentet i retur
-* /sendForsendelse/forsendelse/mottaker[@Type=privatPerson]/fodselsnr - Fødselsnummer på mottaker av signeringsoppdraget
+* **/sendForsendelse/forsendelse/svarSendesTil[@Type=organisasjon]/orgnr** - Organisasjonsnummer til enhenten som skal ha det signerte dokumentet i retur
+* **/sendForsendelse/forsendelse/mottaker[@Type=privatPerson]/fodselsnr** - Fødselsnummer på mottaker av signeringsoppdraget
 
 Følgende nye felter må også fylles ut:
-* /sendForsendelse/forsendelse/signeringUtloper - Angi hvor lenge signeringsoppdraget er gyldig, minimum 1 dag.
-* /sendForsendelse/forsendelse/dokumenter/skalSigneres - Markere ett dokument som inngår i signeringsoppdraget
+* **/sendForsendelse/forsendelse/signeringUtloper** - Angi hvor lenge signeringsoppdraget er gyldig, minimum 1 dag.
+* **/sendForsendelse/forsendelse/dokumenter/skalSigneres** - Markere ett dokument som inngår i signeringsoppdraget
 
 ## Via send forsendelse
 Brukergrensesnittet er oppdatert slik at man kan markere et dokument og angi utløpsdato.
