@@ -1,4 +1,6 @@
 ## Aktivere signeringstjenesten
+Signeringstjenesten må opprettes med Difi og forutsetter at dere allerede har avtale om SDP.
+
 Beskriv hvordan man aktiverer tjenesten. (Aktivering i Svarut, avtale med Difi, etc)
 
 ## ForsendelsesService
