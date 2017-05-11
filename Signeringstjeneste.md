@@ -1,0 +1,29 @@
+## Aktivere signeringstjenesten
+Beskriv hvordan man aktiverer tjenesten. (Aktivering i Svarut, avtale med Difi, etc)
+
+## ForsendelsesService
+Bruker version 7, se https://github.com/ks-no/svarut-dokumentasjon/wiki/ForsendelseServiceV7
+
+Følgende eksisterende felter må fylles ut:
+* Organisasjonsnummer til enhenten som skal ha det signerte dokumentet i retur
+* Fødselsnummer på mottaker av signeringsoppdraget
+
+Følgende nye felter må også fylles ut:
+* Angi hvor lenge signeringsoppdraget er gyldig, minimum 1 dag.
+* Markere ett dokument som inngår i signeringsoppdraget
+
+## Sekvensdiagrammer
+### Mellom fagsystem og Svarut
+![alternative text](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/ks-no/svarut-dokumentasjon/master/signering/puml/fagsystem.puml?2)
+
+Innføringen av signeringsoppdrag gir ingen endringer i oppførsel utover validering. Varslig vil gå ut til Altinn eller SDP dersom innbygger ikke har reservert seg. Dersom innbygger ikke har åpnet Altinn innen lesefristen vil brev gå ut i posten.
+
+Innbygger kan signere elektronisk frem til gyldigheten på signeringsoppdraget utløper, selv om brevet er sendt i posten.
+  
+### Mellom Svarut og innbygger
+![alternative text](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/ks-no/svarut-dokumentasjon/master/signering/puml/innbygger.puml?2)
+
+Innbygger logger på Altinn/SDP og trykker på signeringslenken som er oppgitt i meldingen. Dette er en lenke til Svarut. Svarut vil validere og sjekke at det er et gyldig signeringsoppdrag. 
+
+Innbygger får opp dokumentet og kan velge mellom å signere eller avbryte. Dersom innbygger signerer opprettes det en ny forsendelse til det organisasjonsnummeret som er oppgitt i forsendelsen. Dersom innbygger avbryter er det likevel mulig å signere dersom ikke gyldigheten på signeringsoppdraget ikke er utløpt.
+
