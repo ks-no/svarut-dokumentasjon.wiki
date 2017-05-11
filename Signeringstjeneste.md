@@ -1,7 +1,5 @@
 ## Aktivere signeringstjenesten
-Signeringstjenesten må opprettes med Difi og forutsetter at dere allerede har avtale om SDP.
-
-Beskriv hvordan man aktiverer tjenesten. (Aktivering i Svarut, avtale med Difi, etc)
+Signeringstjenesten må opprettes med Difi og forutsetter at dere allerede har avtale om SDP. Når avtalene er inngått må dere aktivere tjenesten inne på [konfigurasjon](https://svarut.ks.no/konfigurasjon/#/) under SDP-fanen.
 
 ## ForsendelsesService
 Bruker version 7, se https://github.com/ks-no/svarut-dokumentasjon/wiki/ForsendelseServiceV7
