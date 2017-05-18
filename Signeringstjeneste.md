@@ -29,5 +29,5 @@ Innbygger kan signere elektronisk frem til gyldigheten på signeringsoppdraget u
 
 Innbygger logger på Altinn/SDP og trykker på signeringslenken som er oppgitt i meldingen. Dette er en lenke til Svarut. Svarut vil validere og sjekke at det er et gyldig signeringsoppdrag. 
 
-Innbygger får opp dokumentet og kan velge mellom å signere eller avbryte. Dersom innbygger signerer opprettes det en ny forsendelse til det organisasjonsnummeret som er oppgitt i forsendelsen. Dersom innbygger avbryter er det likevel mulig å signere dersom ikke gyldigheten på signeringsoppdraget ikke er utløpt.
+Innbygger får opp dokumentet og kan velge mellom å signere eller avbryte. Dersom innbygger signerer opprettes det en ny forsendelse til det organisasjonsnummeret som er oppgitt i forsendelsen. Dersom innbygger avbryter er det likevel mulig å signere dersom gyldigheten på signeringsoppdraget ikke er utløpt.
 
