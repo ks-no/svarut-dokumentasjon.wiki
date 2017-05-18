@@ -521,8 +521,8 @@ Følgende metadata inkluderes:
 <tr>
 
 <td>signeringUtloper</td>
-<td colspan="2"></td>
-<td>Angi hvor lenge signeringsoppdraget er gyldig, minimum 1 dag.</td>
+<td colspan="2">Angi hvor lenge signeringsoppdraget er gyldig, minimum 1 dag.</td>
+<td>Må anngis ved signering</td>
 </tr>
 </tbody>
 
