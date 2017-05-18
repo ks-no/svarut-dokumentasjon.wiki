@@ -17,7 +17,7 @@ Forsendelsesservicet tilbyr følgende funksjonalitet:
 | retrieveForsendelseIdByEksternRef  | eksternref | List\<forsendelsesid\> | Henter liste med forsendelseider som har denne eksternRef.
 | setForsendelseLestAvEksterntSystem | forsendelsesid,<br/> lestAvFodselsnummer,<br/> navnPaEksterntSystem, <br />datoLest | (Ingen retur) | Benyttes for å sette status til lest når dokumentet har blitt lest utenfor vårt system.
 
-Definisjonsfil (WSDL) for tjenesten finnes her https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV6?wsdl
+Definisjonsfil (WSDL) for tjenesten finnes her https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV7?wsdl
 
 #### sendForsendelse
 SendForsendelse for ekspedering i SvarUt. Hvis du får HTTP 200 ok er forsendelsen er mottat og akseptert av SvarUt. Dette betyr at vi da vil garantere levering til mottaker (kunDigital har ikke garantert levering). Hvis det skulle oppstå problemer vil avsender bli kontaktet. Dette betyr at jobben til avleverende system nå er ferdig.
