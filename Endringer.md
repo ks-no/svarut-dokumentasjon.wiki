@@ -1,6 +1,11 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 19.05.2017
+  * Signeringsløsningen går i produksjontest
+  * sms faktura grunnlag i sms rapport
+  * Send forsendelse med ny layout
+  * Tilgjengelig gjør pdf import for alle i send forsendelse
 * 02.05.2017
   * Fix for sms rapport excel/csv dump, viser mer enn 20 linjer.
   * Fix for sms søk viser flere treff
