@@ -236,7 +236,7 @@ Følgende metadata inkluderes:
 <td>Filnavn</td>
 
 <td>Filnavn er for intern bruk, må være unikt i en forsendelse.</td>
-
+<td>Max 226 tegn. Må ikke inneholde mappe, kun filnavn. (ingen / eller \)
 </tr>
 
 <tr>
