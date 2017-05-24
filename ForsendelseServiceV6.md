@@ -238,7 +238,7 @@ Følgende metadata inkluderes:
 <td>Filnavn</td>
 
 <td>Filnavn er for intern bruk, må være unikt i en forsendelse.</td>
-<td>Max 226 tegn langt, og kan ikke inneholder mapper i navnet. Kun filnavn skal være med.</td>
+<td>Max 226 tegn. Må ikke inneholde mappe, kun filnavn. (ingen / eller \) Disse tegnene er også ugyldige " < > ? * | : De har andre funksjoner i windows og kan ikke brukes i filnavn på windows.</td>
 
 </tr>
 
