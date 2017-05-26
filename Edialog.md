@@ -1,15 +1,31 @@
-# Edialog
+# eDialog
 
-Sikker innsending av brev via SvarUt til mottakersystem i SvarUt. For å starte å bruke Edialog må du benytte svarinn. Edialog kan aktiveres i konfigurasjonen for en avsender i svarut. Alle brev som blir send til edialog mottakeren du konfigurerer vil bruke denne avsender for eventuelle kostnader tilknyttet forsendelsen.
+Sikker innsending av brev via SvarUt til mottakersystem i SvarUt. For å starte å bruke eDialog må du benytte SvarInn.
+eDialog kan aktiveres i konfigurasjonen for en avsender i SvarUt. Alle brev som blir send til eDialog mottakeren du konfigurerer vil bruke denne avsender for eventuelle kostnader tilknyttet forsendelsen.
 
-Edialog er tilgjengelig på https://svarut.ks.no/edialog/
+## eDialog åpen innsending
+eDialog er tilgjengelig på https://svarut.ks.no/edialog/
 Her kan en velge mottaker blandt alle som er registrert i SvarUt.
 
-For å aktivere eDialog må en bruke SvarInn(Mottakerservice). Da vil brevene som er sendt fra edialog automatisk komme inn i saksystemet.
+## eDialog med predefinert mottaker
 
-Det er mulig å lenke til edialog hvor en låser en mottaker, da er urlen https://svarut.ks.no/edialog/mottaker/ \<orgnr\>. Bruk orgnr du har registrert i SvarUt Edialog konfigurasjonen.
+Hvis en vil linke til eDialog med ferdigutfylt mottaker kan en brukelinken https://svarut.ks.no/edialog/mottaker/\<orgnr\>
+Da vil det ikke være mulig å endre mottaker.
 
-Hvis en benytter v6 av forsendelseservicen i SvarUt kan en sende med en lenke til edialog for å besvare forsendelsen. Denne linken vil da ha utfylt avsender, mottaker og tittel.
+
+
+## Svare på forsendelse ved bruk av eDialog
+Hvis en benytter v6 eller nyere av forsendelseservicen i SvarUt kan en sende med en lenke til eDialog for å besvare forsendelsen. Denne linken vil da ha utfylt avsender, mottaker og tittel.
+
+![alternative text](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/ks-no/svarut-dokumentasjon/edialog/edialog.puml?1)
+
+1. En sender inn forsendelse med svarPaForsendelseLink = true, svarSendesTil utfylt med orgnr lik en edialogmottaker.
+2. Avsender får en forsendelseid i retur.
+3. SvarUt sender vanlig varsel til SDP/Altinn her følger det nå med link slik at mottaker kan svare på forsendelsen.
+4. Innbygger/mottaker klikker på "svar på forsendelse" link i Altinn/SDP.
+5. Innbygger/mottaker fyller ut edialog skjema og trykker send.
+6. Edialog lager en ny forsendelse til avsender. Dette er utfylt med svarPaForsendelse lik forsendelseid til opprinnelig forsendelse.
+7. Sak/Arkivsystem mottar forsendelse via SvarInn og ser at dette er svar på utgående forsendelse og putter svaret på samme sak.
 
 
 

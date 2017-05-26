@@ -2,13 +2,14 @@
 participant SAK as "Sak/Arkivsystem"
 participant SvarUt
 participant SDP as "Altinn/SDP"
-actor innbygger
+actor innbygger as "Mottaker/Innbygger"
 participant eDialog
 SAK -> SvarUt : 1. SenderForsendelse med svar på forsendelse link
 SvarUt --> SAK : 2. forsendelseid
 SvarUt -> SDP : 3. Sender varsel med link
 SDP -> innbygger: 4. klikker på link
 innbygger -> eDialog : 5. Fyller ut skjema i edialog
+eDialog --> innbygger : Innbygger får kvittering på epost
 SvarUt <- eDialog : 6. sender skjema til avsender
 SAK <- SvarUt : 7. Mottar forsendelse via SvarInn
 @enduml
