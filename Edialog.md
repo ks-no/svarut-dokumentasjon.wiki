@@ -19,11 +19,12 @@ Hvis en benytter v6 eller nyere av forsendelseservicen i SvarUt kan en sende med
 
 ![alternative text](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/ks-no/svarut-dokumentasjon/edialog/edialog.puml?1)
 
-1. En sender inn forsendelse med svarPaForsendelseLink = true, svarSendesTil utfylt med orgnr lik en edialogmottaker.
+1. En sender inn forsendelse med svarPaForsendelseLink = true, svarSendesTil utfylt med orgnr lik en edialogmottaker sitt orgnr.
 2. Avsender får en forsendelseid i retur.
-3. SvarUt sender vanlig varsel til SDP/Altinn her følger det nå med link slik at mottaker kan svare på forsendelsen.
+3. SvarUt sender vanlig varsel til SDP/Altinn med link for å kunne svare på forsendelsen.
 4. Innbygger/mottaker klikker på "svar på forsendelse" link i Altinn/SDP.
 5. Innbygger/mottaker fyller ut edialog skjema og trykker send.
+6. Edialog sender kvittering på innsendt skjema til Innbygger
 6. Edialog lager en ny forsendelse til avsender. Dette er utfylt med svarPaForsendelse lik forsendelseid til opprinnelig forsendelse.
 7. Sak/Arkivsystem mottar forsendelse via SvarInn og ser at dette er svar på utgående forsendelse og putter svaret på samme sak.
 

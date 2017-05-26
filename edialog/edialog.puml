@@ -9,7 +9,7 @@ SvarUt --> SAK : 2. forsendelseid
 SvarUt -> SDP : 3. Sender varsel med link
 SDP -> innbygger: 4. klikker på link
 innbygger -> eDialog : 5. Fyller ut skjema i edialog
-eDialog --> innbygger : Innbygger får kvittering på epost
-SvarUt <- eDialog : 6. sender skjema til avsender
-SAK <- SvarUt : 7. Mottar forsendelse via SvarInn
+eDialog --> innbygger : 6. Innbygger får kvittering på epost
+SvarUt <- eDialog : 7. sender skjema til avsender
+SAK <- SvarUt : 8. Mottar forsendelse via SvarInn
 @enduml
