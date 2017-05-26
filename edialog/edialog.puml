@@ -1,0 +1,14 @@
+@startuml
+participant SAK as "Sak/Arkivsystem"
+participant SvarUt
+participant SDP as "Altinn/SDP"
+actor innbygger
+participant eDialog
+SAK -> SvarUt : 1. SenderForsendelse med svar på forsendelse link
+SvarUt --> SAK : 2. forsendelseid
+SvarUt -> SDP : 3. Sender varsel med link
+SDP -> innbygger: 4. klikker på link
+innbygger -> eDialog : 5. Fyller ut skjema i edialog
+SvarUt <- eDialog : 6. sender skjema til avsender
+SAK <- SvarUt : 7. Mottar forsendelse via SvarInn
+@enduml
