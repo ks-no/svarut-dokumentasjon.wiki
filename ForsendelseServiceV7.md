@@ -525,6 +525,13 @@ Disse tegnene er også ugyldige " < > ? * | : De har andre funksjoner i windows 
 <td colspan="2">Angi hvor lenge signeringsoppdraget er gyldig, minimum 1 dag.</td>
 <td>Må anngis ved signering</td>
 </tr>
+
+<tr>
+<td>signeringstype</td>
+<td colspan="2">Velge mellom autentisert eller avansert signering.</td>
+<td>Må anngis ved signering</td>
+</tr>
+
 </tbody>
 
 </table>
