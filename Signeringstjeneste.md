@@ -17,6 +17,7 @@ Følgende nye felter må også fylles ut:
 ## Via send forsendelse
 Brukergrensesnittet er oppdatert slik at man kan markere et dokument og angi utløpsdato.
 
+<a name="Sekvensdiagrammer"></a>
 ## Sekvensdiagrammer
 ### Fra fagsystem via Svarut til innbygger
 ![alternative text](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/ks-no/svarut-dokumentasjon/master/signering/puml/fagsystem.puml?2)
