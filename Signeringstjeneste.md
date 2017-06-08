@@ -1,6 +1,7 @@
 ## Aktivering
 Avtale om bruk av signeringstjenesten må gjøres med Difi og forutsetter at dere allerede har avtale om SDP. Når avtalene er inngått må dere aktivere tjenesten inne på [konfigurasjon](https://svarut.ks.no/konfigurasjon/#/) under SDP-fanen.
 
+<a name="api"></a>
 ## API
 Bruker operasjonen _**sendForsendelse**_ i tjenesten [ForsendelseServiceV7](https://github.com/ks-no/svarut-dokumentasjon/wiki/ForsendelseServiceV7)
 
