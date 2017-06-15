@@ -86,7 +86,8 @@ Henter nye forsendelser for autentisert mottaker (basert på angitt mottaker). E
     "filmetadata": [
       {
         "filnavn": "dokument-d1c6d795.pdf",
-        "mimetype": "application/pdf"
+        "mimetype": "application/pdf",
+        "sha256hash": "caaa6a09e4b5ad571c596dd31fb93689d402834a1b92ff660abeb59c534c088e"
       }]
     }]
             </pre>
