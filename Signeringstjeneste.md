@@ -12,7 +12,7 @@ Følgende eksisterende felter må fylles ut:
 
 Følgende nye felter må også fylles ut:
 * **/sendForsendelse/forsendelse/signeringUtloper** - Angi hvor lenge signeringsoppdraget er gyldig, minimum 1 dag.
-* **/sendForsendelse/forsendelse/signeringstype** - Velge mellom autentisert eller avansert signering.
+* **/sendForsendelse/forsendelse/signaturtype** - Velge mellom autentisert eller avansert signering.
 * **/sendForsendelse/forsendelse/dokumenter/skalSigneres** - Markere ett dokument som inngår i signeringsoppdraget
 
 ## Via send forsendelse
