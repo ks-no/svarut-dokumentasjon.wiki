@@ -527,7 +527,7 @@ Disse tegnene er også ugyldige " < > ? * | : De har andre funksjoner i windows 
 </tr>
 
 <tr>
-<td>signeringstype</td>
+<td>signaturtype</td>
 <td colspan="2">Velge mellom autentisert eller avansert signering.</td>
 <td>Må anngis ved signering</td>
 </tr>
