@@ -447,7 +447,7 @@ Disse tegnene er også ugyldige " < > ? * | : De har andre funksjoner i windows 
 <td rowspan="12">SvarSendesTil</td>
 
 <td colspan="2">Addresse, full post adresse må være utfylt. Dette er mottaker som en skal sende til om en vil svare på forsendelsen. Valgfritt å fylle ut</td>
-<td>Ved signeringsoppdrag må PersonDigitalAdresse brukes.</td>
+<td></td>
 </tr>
 
 <tr>
