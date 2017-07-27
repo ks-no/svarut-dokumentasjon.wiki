@@ -773,3 +773,104 @@ Henter liste med forsendelseider som har denne eksternRef. Forsendelsene må væ
 </tbody>
 
 </table>
+
+#### retrieveMottakerSystemForOrgnr
+
+Henter mottakersystem som er konfigurert for orgnr.
+
+<table class="table table-condensed">
+
+<thead>
+
+<tr>
+
+<th>Felt</th>
+
+<th colspan="2">Beskrivelse</th>
+
+<th>Validering</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td class="bold">Organisasjonsnr</td>
+
+<td colspan="2">Organisasjonsnr.</td>
+
+<td>Må være utfylt</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+Du vil få tilbake en liste med:, orgnr, forsendelseType, nivå, mottakersystem, og mottakersystemid.
+<table class="table table-condensed">
+
+<thead>
+
+<tr>
+
+<th>Felt</th>
+
+<th colspan="2">Beskrivelse</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td class="bold">Orgnr</td>
+
+<td colspan="2">Organisasjonsnr.</td>
+
+</tr>
+
+<tr>
+
+<td class="bold">ForsendelseType</td>
+
+<td colspan="2">Forsendelsetypen dette systemet vil motta for, hvis null eller tom vil den kunne motta alle forsendelseTyper.</td>
+
+</tr>
+
+<tr>
+
+<td class="bold">Nivå</td>
+
+<td colspan="2">Hvilket forsendelsenivå dette mottakersystemet støtter.</td>
+
+</tr>
+
+<tr>
+
+<td class="bold">Mottakersystem</td>
+
+<td colspan="2">Navn på mottakersystem</td>
+
+</tr>
+
+<tr>
+
+<td class="bold">Mottakersystemid</td>
+
+<td colspan="2">Id for å identifiserere mottakersystem</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+#### retreiveForsendelseTyper
+
+Henter alle forsnedelseTyper som Svarinn mottakersystem kan konfigureres til å bruke.
