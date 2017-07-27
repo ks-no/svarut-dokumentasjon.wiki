@@ -46,7 +46,7 @@ Følgende metadata inkluderes:
 
 <tr>
 
-<td rowspan="10">Mottaker</td>
+<td rowspan="12">Mottaker</td>
 
 <td colspan="2">Addresse, full post adresse må være utfylt, for sending til Altinn må digitaladresse med orgnr/fødselsnr være utfylt. Støtte for utenlandske adresser.</td>
 <td>Ved signeringsoppdrag må PersonDigitalAdresse brukes.</td>
