@@ -444,10 +444,14 @@ Disse tegnene er også ugyldige " < > ? * | : De har andre funksjoner i windows 
 
 <tr>
 
-<td rowspan="10">SvarSendesTil</td>
+<td rowspan="12">SvarSendesTil</td>
 
-<td colspan="2">PrivatPerson eller Organisasjon, full adresse må være utfylt. Dette er mottaker som en skal sende til om en vil svare på forsendelsen. Valgfritt å fylle ut. Dette blir brukt som avsender adresse i digital kommunikasjon og på print i posten. Vil overstyre avsender adresse i konfigurasjonen. </td>
-<td>Ved signeringsoppdrag må feltet være satt til Organisasjon</td>
+<td colspan="2">Addresse, full post adresse må være utfylt, for sending til Altinn må digitaladresse med orgnr/fødselsnr være utfylt. Støtte for utenlandske adresser.</td>
+<td>Ved signeringsoppdrag må PersonDigitalAdresse brukes.</td>
+</tr>
+
+<tr>
+<th colspan="2">PostAdresse:</th>
 </tr>
 
 <tr>
@@ -490,7 +494,7 @@ Disse tegnene er også ugyldige " < > ? * | : De har andre funksjoner i windows 
 
 <td>Postnummer</td>
 
-<td>Må være utfylt</td>
+<td>Må være utfylt, 4 tall for norske adresser</td>
 
 </tr>
 
@@ -513,19 +517,24 @@ Disse tegnene er også ugyldige " < > ? * | : De har andre funksjoner i windows 
 </tr>
 
 <tr>
+<th colspan="2">DigitalAdresse:</th>
+</tr>
+<tr>
+
 
 <td>Fødselsnr</td>
 
-<td>Må være utfylt om en skal svare til privatperson.</td>
-
+<td>Hvis Privat, må være utfylt for å kunne levere til altinn. </td>
+<td>Ved signeringsoppdrag må dette feltet være utfylt.</td>
 </tr>
 
 <tr>
 
 <td>Orgnr</td>
 
-<td>Må være utfylt om en skal svare til en organisasjon.</td>
-<td>Ved signeringsoppdrag må organisasjonsnummer må være fylt ut.</td>
+<td>Hvis organisasjon, må være utfylt for å kunne levere til altinn.</td>
+
+</tr>
 </tr>
 <tr>
 
