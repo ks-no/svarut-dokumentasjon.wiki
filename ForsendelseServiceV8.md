@@ -16,6 +16,8 @@ Forsendelsesservicet tilbyr følgende funksjonalitet:
 | retrieveForsendelseHistorikk       | forsendelsesid | ForsendelseHistorikk | Henter historikk for en forsendelse, tilsvarer ekspederingsloggen i forsendelsesoversikten.
 | retrieveForsendelseIdByEksternRef  | eksternref | List\<forsendelsesid\> | Henter liste med forsendelseider som har denne eksternRef.
 | setForsendelseLestAvEksterntSystem | forsendelsesid,<br/> lestAvFodselsnummer,<br/> navnPaEksterntSystem, <br />datoLest | (Ingen retur) | Benyttes for å sette status til lest når dokumentet har blitt lest utenfor vårt system.
+| retreiveForsendelseTyper | | List\<String\> | Henter alle forsendelseTyper som kan brukes i SvarInn.
+| retrieveMottakerSystemForOrgnr | String organisasjonsnr | Liste med <br/> orgnr, <br/> forsendelseType, <br/> nivå, <br/> mottakersystem, <br/> mottakersystemid  | Henter alle forsendelseTyper som kan brukes i SvarInn.
 
 Definisjonsfil (WSDL) for tjenesten finnes her https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV8?wsdl
 
