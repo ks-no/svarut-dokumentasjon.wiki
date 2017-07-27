@@ -117,7 +117,7 @@ Følgende metadata inkluderes:
 <td>Land</td>
 
 </tr>
-</tr>
+
 <tr>
 <th colspan="2">DigitalAdresse:</th>
 </tr>
@@ -137,7 +137,7 @@ Følgende metadata inkluderes:
 <td>Hvis organisasjon, må være utfylt for å kunne levere til altinn.</td>
 
 </tr>
-
+</tr>
 <tr>
 
 <td>Avgivende system</td>
