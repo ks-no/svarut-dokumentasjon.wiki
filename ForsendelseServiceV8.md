@@ -778,7 +778,7 @@ Henter liste med forsendelseider som har denne eksternRef. Forsendelsene må væ
 
 #### retrieveMottakerSystemForOrgnr
 
-Henter mottakersystem som er konfigurert for orgnr.
+Henter mottakersystem som er konfigurert for orgnr. Kan brukes hvis en vil vite om mottaker har konfigurert SvarInn og til hvilket system det vil havne.
 
 <table class="table table-condensed">
 
