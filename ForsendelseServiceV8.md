@@ -53,7 +53,7 @@ Følgende metadata inkluderes:
 </tr>
 
 <tr>
-<td colspan="2">PostAdresse:</td>
+<th colspan="2">PostAdresse:</th>
 </tr>
 
 <tr>
@@ -117,8 +117,12 @@ Følgende metadata inkluderes:
 <td>Land</td>
 
 </tr>
-
+</tr>
 <tr>
+<th colspan="2">DigitalAdresse:</th>
+</tr>
+<tr>
+
 
 <td>Fødselsnr</td>
 
