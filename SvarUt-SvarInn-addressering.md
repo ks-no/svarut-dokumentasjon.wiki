@@ -1,4 +1,4 @@
-Tidligere hadde vi kun orgnr addressering på forsendelser. Nå har SvarUt fått støtte for ForsendelseType. ForsendelseType skal beskrive hvilken type forsendelse dette er. Det er KS som styrer hvilken typer en kan benytte til addressering, hvis det er ønskelig med ny type sendes ønske om dette til svarut@ks.no.
+Tidligere hadde vi kun orgnr-adressering på forsendelser. Nå har SvarUt fått støtte for ForsendelseType. ForsendelseType skal beskrive hvilken type forsendelse dette er. Det er KS som styrer hvilken typer en kan benytte til adressering, hvis det er ønskelig med ny type sendes ønske om dette til svarut@ks.no.
 ***
 
 Avleverende system setter på korrekt forsendelseType for sine forsendelser.
