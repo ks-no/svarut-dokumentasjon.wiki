@@ -26,3 +26,11 @@ Fagsystemet
 - 999777888, ks.byggesøknad, alle nivå
 
 Da vil arkivsystemet få alt utenom ks.byggesøknad forsendelser som blir levert til fagsystemet.
+
+## Integrasjoner
+
+### Sending SvarUt
+De som sender meldinger til SvarUt kan sette på forsendelseType.
+
+### Mottak SvarInn
+Trenger ikke gjør noen endringer, filtrering vil skje på SvarUt i konfigurasjonen, listen over forsendelser vil være de mottakersystemet skal motta.
