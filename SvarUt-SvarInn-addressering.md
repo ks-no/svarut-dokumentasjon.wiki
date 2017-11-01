@@ -25,4 +25,4 @@ Arkivsystemet vil da konfigureres slik
 Fagsystemet
 - 999777888, ks.byggesøknad, alle nivå
 
-Da vil arkivsystemet få alt utenom ks.byggesøknad forsendelser.
+Da vil arkivsystemet få alt utenom ks.byggesøknad forsendelser som blir levert til fagsystemet.
