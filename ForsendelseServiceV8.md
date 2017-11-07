@@ -262,6 +262,16 @@ Disse tegnene er også ugyldige " < > ? * | : De har andre funksjoner i windows 
 
 <tr>
 
+<td>DokumentType</td>
+
+<td>Fritekstfelt som kan brukes til å fortelle noe om dokumentTypen til feltet. Kan brukes til noark4 dokumenttyper</td>
+
+<td></td>
+
+</tr>
+
+<tr>
+
 <td>Data</td>
 
 <td>Fildata</td>
