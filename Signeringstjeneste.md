@@ -15,6 +15,9 @@ Følgende nye felter må også fylles ut:
 * **/sendForsendelse/forsendelse/signaturtype** - Velge mellom autentisert eller avansert signering.
 * **/sendForsendelse/forsendelse/dokumenter/skalSigneres** - Markere ett dokument som inngår i signeringsoppdraget
 
+## Hente status på signeringsoppdrag
+I versjon V9 er det mulig å hente status på signeringsoppdrag, https://svarut.ks.no/tjenester/forsendelseservice/ForsendelsesServiceV9?wsdl.
+
 ## Via send forsendelse
 Brukergrensesnittet er oppdatert slik at man kan markere et dokument og angi utløpsdato.
 
