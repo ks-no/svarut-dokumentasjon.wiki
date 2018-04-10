@@ -1,6 +1,55 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
+* 09.10.2018
+  * Mulighet for å sende sensetivdata som nivå4 via edialog
+  * Viser hash av filene vi har mottat i søket
+  * Sende tilgang gjør at en kan endre og lage maler i import pdf, manuell forsendelse.
+* 22.03.2018
+  * FosendelseServiceV10 lagt ut for testing
+* 14.03.2018
+  * Støtte for å linke organisasjon i SvarUt til org i Fiks plattform
+* 23.02.2018
+  * Avviser fakturaforsendelser som skal printes med fakturaark på baksiden.
+* 19.02.2018
+  * Fix flette forsendelse som feilet når alle filene overskred 350mb. Grensen gjelder per forsendelse
+  * Signeringssvar har nå forsendelseType satt.
+  * Kan ikke signere etter at oppdrag er avvist.
+* 13.02.2018
+  * Fix ytelseproblem med mange filer i Send forsendelse.
+* 01.02.2018
+  * Giroark blir vist i søket.
+* 03.01.2018
+  * Kan ikke velge a-post og b-post lenger, faset ut av posten.
+* 07.12.2017
+  * La til størrelse på fil i SvarInn.
+* 15.10.2017
+  * Mulighet for å slå av ettersending i posten for organisasjoner som er varslet i altinn.
+* 03.10.2017
+  * Duplikatsjekk sjekker også alle adressefelt
+* 20.09.2017
+  * Lagt til dato på forsiden av edialog brev
+* 01.09.2017
+  * KunDigitaltLevert lagt inn i rapporter.
+* 23.08.2017
+  * Mottakersystem kan ikke ha samme navn
+  * Lenker følger med i SvarInn
+  * Sjekker orgnr mot difi før aktivering av SDP
+  * Signering lagt ut i produksjon
+* 17.08.2017
+  * Optimaliseringer for store rapporter i søk.
+* 03.08.2017
+  * Svarinn kan konfigureres med foresendelseType
+  * Fix rekkefølge på filer i zip fil. Denne var korrekt, men ved en tilfeldighet.
+* 28.07.2017
+  * Epost på avsender i edialog
+  * land ble ikke med i edialog
+* 03.07.2017
+  * Viser svarPåForsendelseLink i søket
+* 06.06.2017
+  * Send forsendelse, med KunDigital var også begrenset på 350mb, fjernet.
+* 26.05.2017
+  * Aktiverer varsel mail for edialog forsendelser som ikke er sendt.
 * 19.05.2017
   * Signeringsløsningen går i produksjontest
   * sms faktura grunnlag i sms rapport
