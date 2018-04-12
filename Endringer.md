@@ -1,7 +1,7 @@
 Her er en liste over de viktigste endringene i SvarUt, startet i 2015.
 
 # Liste over endringer i SvarUt.
-* 09.10.2018
+* 09.04.2018
   * Mulighet for å sende sensetivdata som nivå4 via edialog
   * Viser hash av filene vi har mottat i søket
   * Sende tilgang gjør at en kan endre og lage maler i import pdf, manuell forsendelse.
